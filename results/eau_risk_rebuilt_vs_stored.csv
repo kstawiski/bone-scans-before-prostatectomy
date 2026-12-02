@@ -1,0 +1,7 @@
+Stored EAU risk group,Low,Favourable intermediate,Unfavourable intermediate,High,Locally advanced,Risk not classifiable,Total
+Low,123,0,0,0,0,0,123
+Favourable intermediate,0,169,0,0,0,0,169
+Unfavourable intermediate,0,0,92,0,0,0,92
+High,0,0,0,71,0,0,71
+Locally advanced,0,0,0,0,14,0,14
+Risk not classifiable,0,0,0,0,0,45,45

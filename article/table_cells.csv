@@ -1,0 +1,289 @@
+table,row,column,printed,source
+Table_1,"Age, years, median (IQR)",All men (n=514),66 (62–70),cohort/descriptive/overall/age_years
+Table_1,"Age, years, median (IQR)",Low or favourable intermediate risk (n=292),67 (62–70),cohort/descriptive/A/age_years
+Table_1,"Age, years, median (IQR)",Higher risk (n=196),66 (62–71),cohort/descriptive/B/age_years
+Table_1,"Age, years, median (IQR)",Risk not classifiable (n=26),65 (60–68),cohort/descriptive/not_classifiable/age_years
+Table_1,"PSA, ng/ml, median (IQR)",All men (n=514),7.1 (5.1–11.2),cohort/descriptive/overall/PSA_ng_mL
+Table_1,"PSA, ng/ml, median (IQR)",Low or favourable intermediate risk (n=292),6.2 (4.6–8.9),cohort/descriptive/A/PSA_ng_mL
+Table_1,"PSA, ng/ml, median (IQR)",Higher risk (n=196),10.5 (6.2–17.1),cohort/descriptive/B/PSA_ng_mL
+Table_1,"PSA, ng/ml, median (IQR)",Risk not classifiable (n=26),7.6 (5.8–9.9),cohort/descriptive/not_classifiable/PSA_ng_mL
+Table_1,  1,All men (n=514),191 (37),cohort/descriptive/overall/biopsy_grade_group/1
+Table_1,  1,Low or favourable intermediate risk (n=292),171 (59),cohort/descriptive/A/biopsy_grade_group/1
+Table_1,  1,Higher risk (n=196),6 (3),cohort/descriptive/B/biopsy_grade_group/1
+Table_1,  1,Risk not classifiable (n=26),14 (54),cohort/descriptive/not_classifiable/biopsy_grade_group/1
+Table_1,  2,All men (n=514),181 (35),cohort/descriptive/overall/biopsy_grade_group/2
+Table_1,  2,Low or favourable intermediate risk (n=292),121 (41),cohort/descriptive/A/biopsy_grade_group/2
+Table_1,  2,Higher risk (n=196),48 (24),cohort/descriptive/B/biopsy_grade_group/2
+Table_1,  2,Risk not classifiable (n=26),12 (46),cohort/descriptive/not_classifiable/biopsy_grade_group/2
+Table_1,  3,All men (n=514),82 (16),cohort/descriptive/overall/biopsy_grade_group/3
+Table_1,  3,Low or favourable intermediate risk (n=292),0 (0),cohort/descriptive/A/biopsy_grade_group/3
+Table_1,  3,Higher risk (n=196),82 (42),cohort/descriptive/B/biopsy_grade_group/3
+Table_1,  3,Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/biopsy_grade_group/3
+Table_1,  4 or 5,All men (n=514),60 (12),cohort/descriptive/overall/biopsy_grade_group/4+5
+Table_1,  4 or 5,Low or favourable intermediate risk (n=292),0 (0),cohort/descriptive/A/biopsy_grade_group/4+5
+Table_1,  4 or 5,Higher risk (n=196),60 (31),cohort/descriptive/B/biopsy_grade_group/4+5
+Table_1,  4 or 5,Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/biopsy_grade_group/4+5
+Table_1,  cT1,All men (n=514),245 (48),cohort/descriptive/overall/clinical_T/cT1+cT1a+cT1b+cT1c
+Table_1,  cT1,Low or favourable intermediate risk (n=292),172 (59),cohort/descriptive/A/clinical_T/cT1+cT1a+cT1b+cT1c
+Table_1,  cT1,Higher risk (n=196),73 (37),cohort/descriptive/B/clinical_T/cT1+cT1a+cT1b+cT1c
+Table_1,  cT1,Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/clinical_T/cT1+cT1a+cT1b+cT1c
+Table_1,  cT2a or cT2b,All men (n=514),148 (29),cohort/descriptive/overall/clinical_T/cT2a+cT2b
+Table_1,  cT2a or cT2b,Low or favourable intermediate risk (n=292),84 (29),cohort/descriptive/A/clinical_T/cT2a+cT2b
+Table_1,  cT2a or cT2b,Higher risk (n=196),64 (33),cohort/descriptive/B/clinical_T/cT2a+cT2b
+Table_1,  cT2a or cT2b,Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/clinical_T/cT2a+cT2b
+Table_1,  cT2c,All men (n=514),55 (11),cohort/descriptive/overall/clinical_T/cT2c
+Table_1,  cT2c,Low or favourable intermediate risk (n=292),26 (9),cohort/descriptive/A/clinical_T/cT2c
+Table_1,  cT2c,Higher risk (n=196),29 (15),cohort/descriptive/B/clinical_T/cT2c
+Table_1,  cT2c,Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/clinical_T/cT2c
+Table_1,"  cT2, not subclassified",All men (n=514),12 (2),cohort/descriptive/overall/clinical_T/cT2
+Table_1,"  cT2, not subclassified",Low or favourable intermediate risk (n=292),10 (3),cohort/descriptive/A/clinical_T/cT2
+Table_1,"  cT2, not subclassified",Higher risk (n=196),2 (1),cohort/descriptive/B/clinical_T/cT2
+Table_1,"  cT2, not subclassified",Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/clinical_T/cT2
+Table_1,  cT3,All men (n=514),8 (2),cohort/descriptive/overall/clinical_T/cT3+cT3a+cT3b+cT4
+Table_1,  cT3,Low or favourable intermediate risk (n=292),0 (0),cohort/descriptive/A/clinical_T/cT3+cT3a+cT3b+cT4
+Table_1,  cT3,Higher risk (n=196),8 (4),cohort/descriptive/B/clinical_T/cT3+cT3a+cT3b+cT4
+Table_1,  cT3,Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/clinical_T/cT3+cT3a+cT3b+cT4
+Table_1,  Not recorded,All men (n=514),46 (9),cohort/descriptive/overall/clinical_T/missing
+Table_1,  Not recorded,Low or favourable intermediate risk (n=292),0 (0),cohort/descriptive/A/clinical_T/missing
+Table_1,  Not recorded,Higher risk (n=196),20 (10),cohort/descriptive/B/clinical_T/missing
+Table_1,  Not recorded,Risk not classifiable (n=26),26 (100),cohort/descriptive/not_classifiable/clinical_T/missing
+Table_1,  Public,All men (n=514),314 (61),cohort/descriptive/overall/hospital/public_hospital
+Table_1,  Public,Low or favourable intermediate risk (n=292),184 (63),cohort/descriptive/A/hospital/public_hospital
+Table_1,  Public,Higher risk (n=196),130 (66),cohort/descriptive/B/hospital/public_hospital
+Table_1,  Public,Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/hospital/public_hospital
+Table_1,  Private,All men (n=514),200 (39),cohort/descriptive/overall/hospital/private_hospital
+Table_1,  Private,Low or favourable intermediate risk (n=292),108 (37),cohort/descriptive/A/hospital/private_hospital
+Table_1,  Private,Higher risk (n=196),66 (34),cohort/descriptive/B/hospital/private_hospital
+Table_1,  Private,Risk not classifiable (n=26),26 (100),cohort/descriptive/not_classifiable/hospital/private_hospital
+Table_1,"  Robot-assisted, da Vinci",All men (n=514),382 (74),cohort/descriptive/overall/platform/da Vinci
+Table_1,"  Robot-assisted, da Vinci",Low or favourable intermediate risk (n=292),234 (80),cohort/descriptive/A/platform/da Vinci
+Table_1,"  Robot-assisted, da Vinci",Higher risk (n=196),122 (62),cohort/descriptive/B/platform/da Vinci
+Table_1,"  Robot-assisted, da Vinci",Risk not classifiable (n=26),26 (100),cohort/descriptive/not_classifiable/platform/da Vinci
+Table_1,"  Robot-assisted, Versius",All men (n=514),103 (20),cohort/descriptive/overall/platform/Versius
+Table_1,"  Robot-assisted, Versius",Low or favourable intermediate risk (n=292),51 (17),cohort/descriptive/A/platform/Versius
+Table_1,"  Robot-assisted, Versius",Higher risk (n=196),52 (27),cohort/descriptive/B/platform/Versius
+Table_1,"  Robot-assisted, Versius",Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/platform/Versius
+Table_1,  Laparoscopic,All men (n=514),29 (6),cohort/descriptive/overall/platform/Laparoscopic
+Table_1,  Laparoscopic,Low or favourable intermediate risk (n=292),7 (2),cohort/descriptive/A/platform/Laparoscopic
+Table_1,  Laparoscopic,Higher risk (n=196),22 (11),cohort/descriptive/B/platform/Laparoscopic
+Table_1,  Laparoscopic,Risk not classifiable (n=26),0 (0),cohort/descriptive/not_classifiable/platform/Laparoscopic
+Table_1,  2024,All men (n=514),231 (45),cohort/descriptive/overall/surgery_year/2024
+Table_1,  2024,Low or favourable intermediate risk (n=292),116 (40),cohort/descriptive/A/surgery_year/2024
+Table_1,  2024,Higher risk (n=196),106 (54),cohort/descriptive/B/surgery_year/2024
+Table_1,  2024,Risk not classifiable (n=26),9 (35),cohort/descriptive/not_classifiable/surgery_year/2024
+Table_1,  2025,All men (n=514),253 (49),cohort/descriptive/overall/surgery_year/2025
+Table_1,  2025,Low or favourable intermediate risk (n=292),162 (55),cohort/descriptive/A/surgery_year/2025
+Table_1,  2025,Higher risk (n=196),79 (40),cohort/descriptive/B/surgery_year/2025
+Table_1,  2025,Risk not classifiable (n=26),12 (46),cohort/descriptive/not_classifiable/surgery_year/2025
+Table_1,"  2026, January and February",All men (n=514),30 (6),cohort/descriptive/overall/surgery_year/2026
+Table_1,"  2026, January and February",Low or favourable intermediate risk (n=292),14 (5),cohort/descriptive/A/surgery_year/2026
+Table_1,"  2026, January and February",Higher risk (n=196),11 (6),cohort/descriptive/B/surgery_year/2026
+Table_1,"  2026, January and February",Risk not classifiable (n=26),5 (19),cohort/descriptive/not_classifiable/surgery_year/2026
+Table_2,Low,Men,123,imaging/by_risk/low/men
+Table_2,Low,Bone scan,119 (96.7),imaging/by_risk/low/bone_scan_performed
+Table_2,Low,PET,21 (17.1),imaging/by_risk/low/PET_performed
+Table_2,Low,Bone scan only,102 (82.9),imaging/by_risk/low/pattern/bone_scan_only
+Table_2,Low,Bone scan and PET,17 (13.8),imaging/by_risk/low/pattern/bone_scan_and_pet
+Table_2,Low,PET only,4 (3.3),imaging/by_risk/low/pattern/pet_only
+Table_2,Low,Neither,0 (0.0),imaging/by_risk/low/pattern/neither
+Table_2,Favourable intermediate,Men,169,imaging/by_risk/favourable_intermediate/men
+Table_2,Favourable intermediate,Bone scan,150 (88.8),imaging/by_risk/favourable_intermediate/bone_scan_performed
+Table_2,Favourable intermediate,PET,46 (27.2),imaging/by_risk/favourable_intermediate/PET_performed
+Table_2,Favourable intermediate,Bone scan only,119 (70.4),imaging/by_risk/favourable_intermediate/pattern/bone_scan_only
+Table_2,Favourable intermediate,Bone scan and PET,31 (18.3),imaging/by_risk/favourable_intermediate/pattern/bone_scan_and_pet
+Table_2,Favourable intermediate,PET only,15 (8.9),imaging/by_risk/favourable_intermediate/pattern/pet_only
+Table_2,Favourable intermediate,Neither,4 (2.4),imaging/by_risk/favourable_intermediate/pattern/neither
+Table_2,Unfavourable intermediate,Men,92,imaging/by_risk/unfavourable_intermediate/men
+Table_2,Unfavourable intermediate,Bone scan,82 (89.1),imaging/by_risk/unfavourable_intermediate/bone_scan_performed
+Table_2,Unfavourable intermediate,PET,33 (35.9),imaging/by_risk/unfavourable_intermediate/PET_performed
+Table_2,Unfavourable intermediate,Bone scan only,59 (64.1),imaging/by_risk/unfavourable_intermediate/pattern/bone_scan_only
+Table_2,Unfavourable intermediate,Bone scan and PET,23 (25.0),imaging/by_risk/unfavourable_intermediate/pattern/bone_scan_and_pet
+Table_2,Unfavourable intermediate,PET only,10 (10.9),imaging/by_risk/unfavourable_intermediate/pattern/pet_only
+Table_2,Unfavourable intermediate,Neither,0 (0.0),imaging/by_risk/unfavourable_intermediate/pattern/neither
+Table_2,High,Men,71,imaging/by_risk/high/men
+Table_2,High,Bone scan,57 (80.3),imaging/by_risk/high/bone_scan_performed
+Table_2,High,PET,31 (43.7),imaging/by_risk/high/PET_performed
+Table_2,High,Bone scan only,40 (56.3),imaging/by_risk/high/pattern/bone_scan_only
+Table_2,High,Bone scan and PET,17 (23.9),imaging/by_risk/high/pattern/bone_scan_and_pet
+Table_2,High,PET only,14 (19.7),imaging/by_risk/high/pattern/pet_only
+Table_2,High,Neither,0 (0.0),imaging/by_risk/high/pattern/neither
+Table_2,Locally advanced,Men,14,imaging/by_risk/locally_advanced/men
+Table_2,Locally advanced,Bone scan,10 (71.4),imaging/by_risk/locally_advanced/bone_scan_performed
+Table_2,Locally advanced,PET,9 (64.3),imaging/by_risk/locally_advanced/PET_performed
+Table_2,Locally advanced,Bone scan only,5 (35.7),imaging/by_risk/locally_advanced/pattern/bone_scan_only
+Table_2,Locally advanced,Bone scan and PET,5 (35.7),imaging/by_risk/locally_advanced/pattern/bone_scan_and_pet
+Table_2,Locally advanced,PET only,4 (28.6),imaging/by_risk/locally_advanced/pattern/pet_only
+Table_2,Locally advanced,Neither,0 (0.0),imaging/by_risk/locally_advanced/pattern/neither
+Table_2,"Higher risk, stage not recorded",Men,19,imaging/by_risk/higher_stage_missing/men
+Table_2,"Higher risk, stage not recorded",Bone scan,14 (73.7),imaging/by_risk/higher_stage_missing/bone_scan_performed
+Table_2,"Higher risk, stage not recorded",PET,8 (42.1),imaging/by_risk/higher_stage_missing/PET_performed
+Table_2,"Higher risk, stage not recorded",Bone scan only,10 (52.6),imaging/by_risk/higher_stage_missing/pattern/bone_scan_only
+Table_2,"Higher risk, stage not recorded",Bone scan and PET,4 (21.1),imaging/by_risk/higher_stage_missing/pattern/bone_scan_and_pet
+Table_2,"Higher risk, stage not recorded",PET only,4 (21.1),imaging/by_risk/higher_stage_missing/pattern/pet_only
+Table_2,"Higher risk, stage not recorded",Neither,1 (5.3),imaging/by_risk/higher_stage_missing/pattern/neither
+Table_2,Not classifiable,Men,26,imaging/by_risk/not_classifiable/men
+Table_2,Not classifiable,Bone scan,24 (92.3),imaging/by_risk/not_classifiable/bone_scan_performed
+Table_2,Not classifiable,PET,5 (19.2),imaging/by_risk/not_classifiable/PET_performed
+Table_2,Not classifiable,Bone scan only,21 (80.8),imaging/by_risk/not_classifiable/pattern/bone_scan_only
+Table_2,Not classifiable,Bone scan and PET,3 (11.5),imaging/by_risk/not_classifiable/pattern/bone_scan_and_pet
+Table_2,Not classifiable,PET only,2 (7.7),imaging/by_risk/not_classifiable/pattern/pet_only
+Table_2,Not classifiable,Neither,0 (0.0),imaging/by_risk/not_classifiable/pattern/neither
+Table_2,Low or favourable intermediate,Men,292,imaging/by_stratum/A/men
+Table_2,Low or favourable intermediate,Bone scan,269 (92.1),imaging/by_stratum/A/bone_scan_performed
+Table_2,Low or favourable intermediate,PET,67 (22.9),imaging/by_stratum/A/PET_performed
+Table_2,Low or favourable intermediate,Bone scan only,221 (75.7),imaging/by_stratum/A/pattern/bone_scan_only
+Table_2,Low or favourable intermediate,Bone scan and PET,48 (16.4),imaging/by_stratum/A/pattern/bone_scan_and_pet
+Table_2,Low or favourable intermediate,PET only,19 (6.5),imaging/by_stratum/A/pattern/pet_only
+Table_2,Low or favourable intermediate,Neither,4 (1.4),imaging/by_stratum/A/pattern/neither
+Table_2,Higher risk,Men,196,imaging/by_stratum/B/men
+Table_2,Higher risk,Bone scan,163 (83.2),imaging/by_stratum/B/bone_scan_performed
+Table_2,Higher risk,PET,81 (41.3),imaging/by_stratum/B/PET_performed
+Table_2,Higher risk,Bone scan only,114 (58.2),imaging/by_stratum/B/pattern/bone_scan_only
+Table_2,Higher risk,Bone scan and PET,49 (25.0),imaging/by_stratum/B/pattern/bone_scan_and_pet
+Table_2,Higher risk,PET only,32 (16.3),imaging/by_stratum/B/pattern/pet_only
+Table_2,Higher risk,Neither,1 (0.5),imaging/by_stratum/B/pattern/neither
+Table_2,All men,Men,514,imaging/overall/men
+Table_2,All men,Bone scan,456 (88.7),imaging/overall/bone_scan_performed
+Table_2,All men,PET,153 (29.8),imaging/overall/PET_performed
+Table_2,All men,Bone scan only,356 (69.3),imaging/overall/pattern/bone_scan_only
+Table_2,All men,Bone scan and PET,100 (19.5),imaging/overall/pattern/bone_scan_and_pet
+Table_2,All men,PET only,53 (10.3),imaging/overall/pattern/pet_only
+Table_2,All men,Neither,5 (1.0),imaging/overall/pattern/neither
+Table_3,Normal,"Scans, n (%)",222 (82.5),bone_scan/by_stratum/A/normal
+Table_3,Normal,"PET recorded, n (%)",14 (6.3),pet_with_bone_scan/A/normal/PET_performed
+Table_3,Normal,"PET: no skeletal lesion, n",13,pet_with_bone_scan/A/normal/skeletal_result/0
+Table_3,Normal,"PET: equivocal skeletal lesion, n",1,pet_with_bone_scan/A/normal/skeletal_result/1
+Table_3,Normal,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/A/normal/skeletal_result/2
+Table_3,Normal,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/A/normal/skeletal_result/NA+no_registry_entry
+Table_3,  No finding suggesting metastasis,"Scans, n (%)",218 (81.0),bone_scan/by_stratum/A/class/NEG
+Table_3,  No finding suggesting metastasis,"PET recorded, n (%)",13 (6.0),pet_with_bone_scan/A/by_bone_class/NEG/PET_performed
+Table_3,  No finding suggesting metastasis,"PET: no skeletal lesion, n",12,pet_with_bone_scan/A/by_bone_class/NEG/skeletal_result/0
+Table_3,  No finding suggesting metastasis,"PET: equivocal skeletal lesion, n",1,pet_with_bone_scan/A/by_bone_class/NEG/skeletal_result/1
+Table_3,  No finding suggesting metastasis,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/A/by_bone_class/NEG/skeletal_result/2
+Table_3,  No finding suggesting metastasis,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/A/by_bone_class/NEG/skeletal_result/NA+no_registry_entry
+Table_3,  Benign or nonspecific focus,"Scans, n (%)",4 (1.5),bone_scan/by_stratum/A/class/BEN
+Table_3,  Benign or nonspecific focus,"PET recorded, n (%)",1 (25.0),pet_with_bone_scan/A/by_bone_class/BEN/PET_performed
+Table_3,  Benign or nonspecific focus,"PET: no skeletal lesion, n",1,pet_with_bone_scan/A/by_bone_class/BEN/skeletal_result/0
+Table_3,  Benign or nonspecific focus,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/A/by_bone_class/BEN/skeletal_result/1
+Table_3,  Benign or nonspecific focus,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/A/by_bone_class/BEN/skeletal_result/2
+Table_3,  Benign or nonspecific focus,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/A/by_bone_class/BEN/skeletal_result/NA+no_registry_entry
+Table_3,Abnormal,"Scans, n (%)",47 (17.5),bone_scan/by_stratum/A/abnormal
+Table_3,Abnormal,"PET recorded, n (%)",34 (72.3),pet_with_bone_scan/A/abnormal/PET_performed
+Table_3,Abnormal,"PET: no skeletal lesion, n",29,pet_with_bone_scan/A/abnormal/skeletal_result/0
+Table_3,Abnormal,"PET: equivocal skeletal lesion, n",4,pet_with_bone_scan/A/abnormal/skeletal_result/1
+Table_3,Abnormal,"PET: skeletal metastasis reported or suspected, n",1,pet_with_bone_scan/A/abnormal/skeletal_result/2
+Table_3,Abnormal,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/A/abnormal/skeletal_result/NA+no_registry_entry
+Table_3,  Equivocal,"Scans, n (%)",30 (11.2),bone_scan/by_stratum/A/class/EQV
+Table_3,  Equivocal,"PET recorded, n (%)",19 (63.3),pet_with_bone_scan/A/by_bone_class/EQV/PET_performed
+Table_3,  Equivocal,"PET: no skeletal lesion, n",15,pet_with_bone_scan/A/by_bone_class/EQV/skeletal_result/0
+Table_3,  Equivocal,"PET: equivocal skeletal lesion, n",4,pet_with_bone_scan/A/by_bone_class/EQV/skeletal_result/1
+Table_3,  Equivocal,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/A/by_bone_class/EQV/skeletal_result/2
+Table_3,  Equivocal,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/A/by_bone_class/EQV/skeletal_result/NA+no_registry_entry
+Table_3,  Focal uptake without a conclusion,"Scans, n (%)",8 (3.0),bone_scan/by_stratum/A/class/FOC
+Table_3,  Focal uptake without a conclusion,"PET recorded, n (%)",8 (100.0),pet_with_bone_scan/A/by_bone_class/FOC/PET_performed
+Table_3,  Focal uptake without a conclusion,"PET: no skeletal lesion, n",7,pet_with_bone_scan/A/by_bone_class/FOC/skeletal_result/0
+Table_3,  Focal uptake without a conclusion,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/A/by_bone_class/FOC/skeletal_result/1
+Table_3,  Focal uptake without a conclusion,"PET: skeletal metastasis reported or suspected, n",1,pet_with_bone_scan/A/by_bone_class/FOC/skeletal_result/2
+Table_3,  Focal uptake without a conclusion,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/A/by_bone_class/FOC/skeletal_result/NA+no_registry_entry
+Table_3,  Suspicious for metastasis,"Scans, n (%)",9 (3.3),bone_scan/by_stratum/A/class/SUS
+Table_3,  Suspicious for metastasis,"PET recorded, n (%)",7 (77.8),pet_with_bone_scan/A/by_bone_class/SUS/PET_performed
+Table_3,  Suspicious for metastasis,"PET: no skeletal lesion, n",7,pet_with_bone_scan/A/by_bone_class/SUS/skeletal_result/0
+Table_3,  Suspicious for metastasis,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/A/by_bone_class/SUS/skeletal_result/1
+Table_3,  Suspicious for metastasis,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/A/by_bone_class/SUS/skeletal_result/2
+Table_3,  Suspicious for metastasis,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/A/by_bone_class/SUS/skeletal_result/NA+no_registry_entry
+Table_3,Normal,"Scans, n (%)",131 (80.4),bone_scan/by_stratum/B/normal
+Table_3,Normal,"PET recorded, n (%)",24 (18.3),pet_with_bone_scan/B/normal/PET_performed
+Table_3,Normal,"PET: no skeletal lesion, n",23,pet_with_bone_scan/B/normal/skeletal_result/0
+Table_3,Normal,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/normal/skeletal_result/1
+Table_3,Normal,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/B/normal/skeletal_result/2
+Table_3,Normal,"PET: no skeletal result recorded, n",1,pet_with_bone_scan/B/normal/skeletal_result/NA+no_registry_entry
+Table_3,  No finding suggesting metastasis,"Scans, n (%)",128 (78.5),bone_scan/by_stratum/B/class/NEG
+Table_3,  No finding suggesting metastasis,"PET recorded, n (%)",22 (17.2),pet_with_bone_scan/B/by_bone_class/NEG/PET_performed
+Table_3,  No finding suggesting metastasis,"PET: no skeletal lesion, n",21,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/0
+Table_3,  No finding suggesting metastasis,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/1
+Table_3,  No finding suggesting metastasis,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/2
+Table_3,  No finding suggesting metastasis,"PET: no skeletal result recorded, n",1,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/NA+no_registry_entry
+Table_3,  Benign or nonspecific focus,"Scans, n (%)",3 (1.8),bone_scan/by_stratum/B/class/BEN
+Table_3,  Benign or nonspecific focus,"PET recorded, n (%)",2 (66.7),pet_with_bone_scan/B/by_bone_class/BEN/PET_performed
+Table_3,  Benign or nonspecific focus,"PET: no skeletal lesion, n",2,pet_with_bone_scan/B/by_bone_class/BEN/skeletal_result/0
+Table_3,  Benign or nonspecific focus,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/by_bone_class/BEN/skeletal_result/1
+Table_3,  Benign or nonspecific focus,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/B/by_bone_class/BEN/skeletal_result/2
+Table_3,  Benign or nonspecific focus,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/B/by_bone_class/BEN/skeletal_result/NA+no_registry_entry
+Table_3,Abnormal,"Scans, n (%)",32 (19.6),bone_scan/by_stratum/B/abnormal
+Table_3,Abnormal,"PET recorded, n (%)",25 (78.1),pet_with_bone_scan/B/abnormal/PET_performed
+Table_3,Abnormal,"PET: no skeletal lesion, n",23,pet_with_bone_scan/B/abnormal/skeletal_result/0
+Table_3,Abnormal,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/abnormal/skeletal_result/1
+Table_3,Abnormal,"PET: skeletal metastasis reported or suspected, n",1,pet_with_bone_scan/B/abnormal/skeletal_result/2
+Table_3,Abnormal,"PET: no skeletal result recorded, n",1,pet_with_bone_scan/B/abnormal/skeletal_result/NA+no_registry_entry
+Table_3,  Equivocal,"Scans, n (%)",21 (12.9),bone_scan/by_stratum/B/class/EQV
+Table_3,  Equivocal,"PET recorded, n (%)",15 (71.4),pet_with_bone_scan/B/by_bone_class/EQV/PET_performed
+Table_3,  Equivocal,"PET: no skeletal lesion, n",14,pet_with_bone_scan/B/by_bone_class/EQV/skeletal_result/0
+Table_3,  Equivocal,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/by_bone_class/EQV/skeletal_result/1
+Table_3,  Equivocal,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/B/by_bone_class/EQV/skeletal_result/2
+Table_3,  Equivocal,"PET: no skeletal result recorded, n",1,pet_with_bone_scan/B/by_bone_class/EQV/skeletal_result/NA+no_registry_entry
+Table_3,  Focal uptake without a conclusion,"Scans, n (%)",9 (5.5),bone_scan/by_stratum/B/class/FOC
+Table_3,  Focal uptake without a conclusion,"PET recorded, n (%)",8 (88.9),pet_with_bone_scan/B/by_bone_class/FOC/PET_performed
+Table_3,  Focal uptake without a conclusion,"PET: no skeletal lesion, n",7,pet_with_bone_scan/B/by_bone_class/FOC/skeletal_result/0
+Table_3,  Focal uptake without a conclusion,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/by_bone_class/FOC/skeletal_result/1
+Table_3,  Focal uptake without a conclusion,"PET: skeletal metastasis reported or suspected, n",1,pet_with_bone_scan/B/by_bone_class/FOC/skeletal_result/2
+Table_3,  Focal uptake without a conclusion,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/B/by_bone_class/FOC/skeletal_result/NA+no_registry_entry
+Table_3,  Suspicious for metastasis,"Scans, n (%)",2 (1.2),bone_scan/by_stratum/B/class/SUS
+Table_3,  Suspicious for metastasis,"PET recorded, n (%)",2 (100.0),pet_with_bone_scan/B/by_bone_class/SUS/PET_performed
+Table_3,  Suspicious for metastasis,"PET: no skeletal lesion, n",2,pet_with_bone_scan/B/by_bone_class/SUS/skeletal_result/0
+Table_3,  Suspicious for metastasis,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/by_bone_class/SUS/skeletal_result/1
+Table_3,  Suspicious for metastasis,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/B/by_bone_class/SUS/skeletal_result/2
+Table_3,  Suspicious for metastasis,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/B/by_bone_class/SUS/skeletal_result/NA+no_registry_entry
+Table_4,Main analysis,Men,292,imaging/by_stratum/A/men
+Table_4,Main analysis,"Bone scan, n (%)",269 (92.1),bone_scan/by_stratum/A/registry_recorded
+Table_4,Main analysis,"Abnormal scan, n/N (%)",47/269 (17.5),bone_scan/by_stratum/A/abnormal
+Table_4,Main analysis,"PET, men with abnormal scan, n/N (%)",34/47 (72.3),pet_with_bone_scan/A/abnormal/PET_performed
+Table_4,Main analysis,"PET, men with normal scan, n/N (%)",14/222 (6.3),pet_with_bone_scan/A/normal/PET_performed
+Table_4,Main analysis,"Difference, percentage points (95% CI)",66.0 (51.4 to 77.0),pet_with_bone_scan/A/difference_abnormal_minus_normal
+Table_4,"Men with PSA below 10 ng/ml, grade group 1 and stage cT1c or cT2a",Men,105,sensitivity/a_strict_low_risk/imaging/overall/men
+Table_4,"Men with PSA below 10 ng/ml, grade group 1 and stage cT1c or cT2a","Bone scan, n (%)",102 (97.1),sensitivity/a_strict_low_risk/imaging/overall/bone_scan_performed
+Table_4,"Men with PSA below 10 ng/ml, grade group 1 and stage cT1c or cT2a","Abnormal scan, n/N (%)",19/102 (18.6),sensitivity/a_strict_low_risk/bone_scan/overall/abnormal
+Table_4,"Men with PSA below 10 ng/ml, grade group 1 and stage cT1c or cT2a","PET, men with abnormal scan, n/N (%)",14/19 (73.7),sensitivity/a_strict_low_risk/pet_with_bone_scan/abnormal/PET_performed
+Table_4,"Men with PSA below 10 ng/ml, grade group 1 and stage cT1c or cT2a","PET, men with normal scan, n/N (%)",1/83 (1.2),sensitivity/a_strict_low_risk/pet_with_bone_scan/normal/PET_performed
+Table_4,"Men with PSA below 10 ng/ml, grade group 1 and stage cT1c or cT2a","Difference, percentage points (95% CI)",72.5 (49.4 to 87.0),sensitivity/a_strict_low_risk/pet_with_bone_scan/difference_abnormal_minus_normal
+Table_4,Robot-assisted operations only,Men,285,sensitivity/b_robot_assisted_only/imaging/overall/men
+Table_4,Robot-assisted operations only,"Bone scan, n (%)",263 (92.3),sensitivity/b_robot_assisted_only/imaging/overall/bone_scan_performed
+Table_4,Robot-assisted operations only,"Abnormal scan, n/N (%)",46/263 (17.5),sensitivity/b_robot_assisted_only/bone_scan/overall/abnormal
+Table_4,Robot-assisted operations only,"PET, men with abnormal scan, n/N (%)",33/46 (71.7),sensitivity/b_robot_assisted_only/pet_with_bone_scan/abnormal/PET_performed
+Table_4,Robot-assisted operations only,"PET, men with normal scan, n/N (%)",14/217 (6.5),sensitivity/b_robot_assisted_only/pet_with_bone_scan/normal/PET_performed
+Table_4,Robot-assisted operations only,"Difference, percentage points (95% CI)",65.3 (50.4 to 76.5),sensitivity/b_robot_assisted_only/pet_with_bone_scan/difference_abnormal_minus_normal
+Table_4,Robot-assisted operations at the public hospital,Men,177,sensitivity/h_robot_assisted_public_hospital/imaging/overall/men
+Table_4,Robot-assisted operations at the public hospital,"Bone scan, n (%)",162 (91.5),sensitivity/h_robot_assisted_public_hospital/imaging/overall/bone_scan_performed
+Table_4,Robot-assisted operations at the public hospital,"Abnormal scan, n/N (%)",28/162 (17.3),sensitivity/h_robot_assisted_public_hospital/bone_scan/overall/abnormal
+Table_4,Robot-assisted operations at the public hospital,"PET, men with abnormal scan, n/N (%)",20/28 (71.4),sensitivity/h_robot_assisted_public_hospital/pet_with_bone_scan/abnormal/PET_performed
+Table_4,Robot-assisted operations at the public hospital,"PET, men with normal scan, n/N (%)",8/134 (6.0),sensitivity/h_robot_assisted_public_hospital/pet_with_bone_scan/normal/PET_performed
+Table_4,Robot-assisted operations at the public hospital,"Difference, percentage points (95% CI)",65.5 (46.2 to 79.1),sensitivity/h_robot_assisted_public_hospital/pet_with_bone_scan/difference_abnormal_minus_normal
+Table_4,Operations at the private hospital,Men,108,sensitivity/i_private_hospital/imaging/overall/men
+Table_4,Operations at the private hospital,"Bone scan, n (%)",101 (93.5),sensitivity/i_private_hospital/imaging/overall/bone_scan_performed
+Table_4,Operations at the private hospital,"Abnormal scan, n/N (%)",18/101 (17.8),sensitivity/i_private_hospital/bone_scan/overall/abnormal
+Table_4,Operations at the private hospital,"PET, men with abnormal scan, n/N (%)",13/18 (72.2),sensitivity/i_private_hospital/pet_with_bone_scan/abnormal/PET_performed
+Table_4,Operations at the private hospital,"PET, men with normal scan, n/N (%)",6/83 (7.2),sensitivity/i_private_hospital/pet_with_bone_scan/normal/PET_performed
+Table_4,Operations at the private hospital,"Difference, percentage points (95% CI)",65.0 (40.7 to 80.8),sensitivity/i_private_hospital/pet_with_bone_scan/difference_abnormal_minus_normal
+Table_4,Without men staged cT2c,Men,266,sensitivity/g_without_cT2c/imaging/overall/men
+Table_4,Without men staged cT2c,"Bone scan, n (%)",248 (93.2),sensitivity/g_without_cT2c/imaging/overall/bone_scan_performed
+Table_4,Without men staged cT2c,"Abnormal scan, n/N (%)",43/248 (17.3),sensitivity/g_without_cT2c/bone_scan/overall/abnormal
+Table_4,Without men staged cT2c,"PET, men with abnormal scan, n/N (%)",31/43 (72.1),sensitivity/g_without_cT2c/pet_with_bone_scan/abnormal/PET_performed
+Table_4,Without men staged cT2c,"PET, men with normal scan, n/N (%)",11/205 (5.4),sensitivity/g_without_cT2c/pet_with_bone_scan/normal/PET_performed
+Table_4,Without men staged cT2c,"Difference, percentage points (95% CI)",66.7 (51.4 to 78.1),sensitivity/g_without_cT2c/pet_with_bone_scan/difference_abnormal_minus_normal
+Table_4,Examinations documented in any clinical record counted,Men,292,sensitivity/c_examinations_documented_in_any_record/imaging/overall/men
+Table_4,Examinations documented in any clinical record counted,"Bone scan, n (%)",272 (93.2),sensitivity/c_examinations_documented_in_any_record/imaging/overall/bone_scan_performed
+Table_4,Examinations documented in any clinical record counted,"Abnormal scan, n/N (%)",47/269 (17.5),sensitivity/c_examinations_documented_in_any_record/bone_scan/overall/abnormal
+Table_4,Examinations documented in any clinical record counted,"PET, men with abnormal scan, n/N (%)",34/47 (72.3),sensitivity/c_examinations_documented_in_any_record/pet_with_bone_scan/abnormal/PET_performed
+Table_4,Examinations documented in any clinical record counted,"PET, men with normal scan, n/N (%)",17/222 (7.7),sensitivity/c_examinations_documented_in_any_record/pet_with_bone_scan/normal/PET_performed
+Table_4,Examinations documented in any clinical record counted,"Difference, percentage points (95% CI)",64.7 (50.0 to 75.8),sensitivity/c_examinations_documented_in_any_record/pet_with_bone_scan/difference_abnormal_minus_normal
+Table_4,Focal uptake without a conclusion counted as normal,Men,292,sensitivity/d_abnormal_without_FOC/imaging/overall/men
+Table_4,Focal uptake without a conclusion counted as normal,"Bone scan, n (%)",269 (92.1),sensitivity/d_abnormal_without_FOC/imaging/overall/bone_scan_performed
+Table_4,Focal uptake without a conclusion counted as normal,"Abnormal scan, n/N (%)",39/269 (14.5),sensitivity/d_abnormal_without_FOC/bone_scan/overall/abnormal
+Table_4,Focal uptake without a conclusion counted as normal,"PET, men with abnormal scan, n/N (%)",26/39 (66.7),sensitivity/d_abnormal_without_FOC/pet_with_bone_scan/abnormal/PET_performed
+Table_4,Focal uptake without a conclusion counted as normal,"PET, men with normal scan, n/N (%)",22/230 (9.6),sensitivity/d_abnormal_without_FOC/pet_with_bone_scan/normal/PET_performed
+Table_4,Focal uptake without a conclusion counted as normal,"Difference, percentage points (95% CI)",57.1 (40.8 to 70.2),sensitivity/d_abnormal_without_FOC/pet_with_bone_scan/difference_abnormal_minus_normal
+Table_4,Abnormal by our classification or by the one stored in the study database,Men,292,sensitivity/e_abnormal_registry_or_reviewed/imaging/overall/men
+Table_4,Abnormal by our classification or by the one stored in the study database,"Bone scan, n (%)",269 (92.1),sensitivity/e_abnormal_registry_or_reviewed/imaging/overall/bone_scan_performed
+Table_4,Abnormal by our classification or by the one stored in the study database,"Abnormal scan, n/N (%)",57/269 (21.2),sensitivity/e_abnormal_registry_or_reviewed/bone_scan/overall/abnormal
+Table_4,Abnormal by our classification or by the one stored in the study database,"PET, men with abnormal scan, n/N (%)",36/57 (63.2),sensitivity/e_abnormal_registry_or_reviewed/pet_with_bone_scan/abnormal/PET_performed
+Table_4,Abnormal by our classification or by the one stored in the study database,"PET, men with normal scan, n/N (%)",12/212 (5.7),sensitivity/e_abnormal_registry_or_reviewed/pet_with_bone_scan/normal/PET_performed
+Table_4,Abnormal by our classification or by the one stored in the study database,"Difference, percentage points (95% CI)",57.5 (43.9 to 69.1),sensitivity/e_abnormal_registry_or_reviewed/pet_with_bone_scan/difference_abnormal_minus_normal

@@ -1,0 +1,10 @@
+Analysis,Men,"Bone scan, n (%)","Abnormal scan, n/N (%)","PET, men with abnormal scan, n/N (%)","PET, men with normal scan, n/N (%)","Difference, percentage points (95% CI)"
+Main analysis,292,269 (92.1),47/269 (17.5),34/47 (72.3),14/222 (6.3),66.0 (51.4 to 77.0)
+"Men with PSA below 10 ng/ml, grade group 1 and stage cT1c or cT2a",105,102 (97.1),19/102 (18.6),14/19 (73.7),1/83 (1.2),72.5 (49.4 to 87.0)
+Robot-assisted operations only,285,263 (92.3),46/263 (17.5),33/46 (71.7),14/217 (6.5),65.3 (50.4 to 76.5)
+Robot-assisted operations at the public hospital,177,162 (91.5),28/162 (17.3),20/28 (71.4),8/134 (6.0),65.5 (46.2 to 79.1)
+Operations at the private hospital,108,101 (93.5),18/101 (17.8),13/18 (72.2),6/83 (7.2),65.0 (40.7 to 80.8)
+Without men staged cT2c,266,248 (93.2),43/248 (17.3),31/43 (72.1),11/205 (5.4),66.7 (51.4 to 78.1)
+Examinations documented in any clinical record counted,292,272 (93.2),47/269 (17.5),34/47 (72.3),17/222 (7.7),64.7 (50.0 to 75.8)
+Focal uptake without a conclusion counted as normal,292,269 (92.1),39/269 (14.5),26/39 (66.7),22/230 (9.6),57.1 (40.8 to 70.2)
+Abnormal by our classification or by the one stored in the study database,292,269 (92.1),57/269 (21.2),36/57 (63.2),12/212 (5.7),57.5 (43.9 to 69.1)

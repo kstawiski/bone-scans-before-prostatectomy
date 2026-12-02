@@ -1,0 +1,6 @@
+Predictor,Odds ratio,95% CI,Men with abnormal finding,Model status
+Low or favourable intermediate risk vs higher risk,0.85,0.51 to 1.41,79/432 (18.3%),Estimated
+Private hospital vs public hospital,1.16,0.68 to 1.95,79/432 (18.3%),Estimated
+2025 vs 2024,1.27,0.75 to 2.16,79/432 (18.3%),Estimated
+2026 vs 2024,2.96,1.19 to 7.35,79/432 (18.3%),Estimated
+"Age, per 5 years",1.02,0.84 to 1.24,79/432 (18.3%),Estimated

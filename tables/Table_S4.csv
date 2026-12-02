@@ -1,0 +1,53 @@
+Risk group,Measure,Abnormal,Abnormal 95% CI (%),Normal,Normal 95% CI (%),Abnormal minus normal,Difference 95% CI
+All men,Men,82,,374,,,
+All men,"Diagnostic PSA to surgery, days",160 (125.25–206.25),,138.5 (100.25–189.25),,,
+All men,Diagnostic PSA interval available,46/82 (56.1%),45.3 to 66.3,222/374 (59.4%),54.3 to 64.2,,
+All men,PSA persistence assessable,49/82 (59.8%),48.9 to 69.7,196/374 (52.4%),47.3 to 57.4,,
+All men,PSA persistence among assessable men,4/49 (8.2%),3.2 to 19.2,17/196 (8.7%),5.5 to 13.5,,
+All men,Pathological node status assessed,61/82 (74.4%),64.0 to 82.6,230/374 (61.5%),56.5 to 66.3,,
+All men,pN1 among men with nodes assessed,10/61 (16.4%),9.2 to 27.6,24/230 (10.4%),7.1 to 15.1,,
+All men,pN0,51/82 (62.2%),51.4 to 71.9,206/374 (55.1%),50.0 to 60.0,,
+All men,pN1,10/82 (12.2%),6.8 to 21.0,24/374 (6.4%),4.3 to 9.4,,
+All men,pNX,21/82 (25.6%),17.4 to 36.0,144/374 (38.5%),33.7 to 43.5,,
+All men,"Median diagnostic PSA-to-surgery interval, days",,,,,21.5,-3.0 to 51.0
+All men,"PSA persistence, percentage points",,,,,-0.5,-7.4 to 11.0
+All men,"pN1 among men with nodes assessed, percentage points",,,,,6.0,-2.6 to 17.7
+Low or favourable intermediate risk,Men,47,,222,,,
+Low or favourable intermediate risk,"Diagnostic PSA to surgery, days",157.5 (134.25–200.25),,152.5 (109–199),,,
+Low or favourable intermediate risk,Diagnostic PSA interval available,22/47 (46.8%),33.3 to 60.8,132/222 (59.5%),52.9 to 65.7,,
+Low or favourable intermediate risk,PSA persistence assessable,29/47 (61.7%),47.4 to 74.2,113/222 (50.9%),44.4 to 57.4,,
+Low or favourable intermediate risk,PSA persistence among assessable men,2/29 (6.9%),1.9 to 22.0,6/113 (5.3%),2.5 to 11.1,,
+Low or favourable intermediate risk,Pathological node status assessed,30/47 (63.8%),49.5 to 76.0,106/222 (47.7%),41.3 to 54.3,,
+Low or favourable intermediate risk,pN1 among men with nodes assessed,3/30 (10.0%),3.5 to 25.6,3/106 (2.8%),1.0 to 8.0,,
+Low or favourable intermediate risk,pN0,27/47 (57.4%),43.3 to 70.5,103/222 (46.4%),40.0 to 53.0,,
+Low or favourable intermediate risk,pN1,3/47 (6.4%),2.2 to 17.2,3/222 (1.4%),0.5 to 3.9,,
+Low or favourable intermediate risk,pNX,17/47 (36.2%),24.0 to 50.5,116/222 (52.3%),45.7 to 58.7,,
+Low or favourable intermediate risk,"Median diagnostic PSA-to-surgery interval, days",,,,,5.0,-18.5 to 54.0
+Low or favourable intermediate risk,"PSA persistence, percentage points",,,,,1.6,-6.1 to 16.9
+Low or favourable intermediate risk,"pN1 among men with nodes assessed, percentage points",,,,,7.2,-1.2 to 22.9
+Higher risk,Men,32,,131,,,
+Higher risk,"Diagnostic PSA to surgery, days",157.5 (120–203),,111 (94–158),,,
+Higher risk,Diagnostic PSA interval available,22/32 (68.8%),51.4 to 82.0,77/131 (58.8%),50.2 to 66.8,,
+Higher risk,PSA persistence assessable,18/32 (56.2%),39.3 to 71.8,76/131 (58.0%),49.5 to 66.1,,
+Higher risk,PSA persistence among assessable men,2/18 (11.1%),3.1 to 32.8,11/76 (14.5%),8.3 to 24.1,,
+Higher risk,Pathological node status assessed,28/32 (87.5%),71.9 to 95.0,117/131 (89.3%),82.9 to 93.5,,
+Higher risk,pN1 among men with nodes assessed,7/28 (25.0%),12.7 to 43.4,21/117 (17.9%),12.0 to 25.9,,
+Higher risk,pN0,21/32 (65.6%),48.3 to 79.6,96/131 (73.3%),65.1 to 80.1,,
+Higher risk,pN1,7/32 (21.9%),11.0 to 38.8,21/131 (16.0%),10.7 to 23.3,,
+Higher risk,pNX,4/32 (12.5%),5.0 to 28.1,14/131 (10.7%),6.5 to 17.1,,
+Higher risk,"Median diagnostic PSA-to-surgery interval, days",,,,,46.5,-1.0 to 80.0
+Higher risk,"PSA persistence, percentage points",,,,,-3.4,-15.9 to 19.2
+Higher risk,"pN1 among men with nodes assessed, percentage points",,,,,7.1,-7.6 to 26.3
+Risk not classifiable,Men,3,,21,,,
+Risk not classifiable,"Diagnostic PSA to surgery, days",not shown (fewer than 5 men),,158 (115–208),,,
+Risk not classifiable,Diagnostic PSA interval available,2/3 (66.7%),20.8 to 93.9,13/21 (61.9%),40.9 to 79.2,,
+Risk not classifiable,PSA persistence assessable,2/3 (66.7%),20.8 to 93.9,7/21 (33.3%),17.2 to 54.6,,
+Risk not classifiable,PSA persistence among assessable men,0/2 (0.0%),0.0 to 65.8,0/7 (0.0%),0.0 to 35.4,,
+Risk not classifiable,Pathological node status assessed,3/3 (100.0%),43.9 to 100.0,7/21 (33.3%),17.2 to 54.6,,
+Risk not classifiable,pN1 among men with nodes assessed,0/3 (0.0%),0.0 to 56.1,0/7 (0.0%),0.0 to 35.4,,
+Risk not classifiable,pN0,3/3 (100.0%),43.9 to 100.0,7/21 (33.3%),17.2 to 54.6,,
+Risk not classifiable,pN1,0/3 (0.0%),0.0 to 56.1,0/21 (0.0%),0.0 to 15.5,,
+Risk not classifiable,pNX,0/3 (0.0%),0.0 to 56.1,14/21 (66.7%),45.4 to 82.8,,
+Risk not classifiable,"Median diagnostic PSA-to-surgery interval, days",,,,,,
+Risk not classifiable,"PSA persistence, percentage points",,,,,0.0,-35.4 to 65.8
+Risk not classifiable,"pN1 among men with nodes assessed, percentage points",,,,,0.0,-35.4 to 56.1

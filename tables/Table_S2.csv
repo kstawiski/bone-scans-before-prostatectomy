@@ -1,0 +1,9 @@
+Sensitivity analysis,Men,Bone scan performed,Bone scan performed 95% CI (%),Abnormal finding among men with a bone scan result,Abnormal finding among men with a bone scan result 95% CI (%),PET with abnormal bone scan,PET with abnormal bone scan 95% CI (%),PET with normal bone scan,PET with normal bone scan 95% CI (%),"Difference in PET use, percentage points","Difference 95% CI, percentage points"
+a. Strict low risk,105,102/105 (97.1%),91.9 to 99.0,19/102 (18.6%),12.3 to 27.3,14/19 (73.7%),51.2 to 88.2,1/83 (1.2%),0.2 to 6.5,72.5,49.4 to 87.0
+b. Robot-assisted operations,285,263/285 (92.3%),88.6 to 94.8,46/263 (17.5%),13.4 to 22.5,33/46 (71.7%),57.5 to 82.7,14/217 (6.5%),3.9 to 10.5,65.3,50.4 to 76.5
+c. Examinations documented in any record,292,272/292 (93.2%),89.7 to 95.5,47/269 (17.5%),13.4 to 22.5,34/47 (72.3%),58.2 to 83.1,17/222 (7.7%),4.8 to 11.9,64.7,50.0 to 75.8
+d. Abnormal findings excluding focal uptake without a conclusion,292,269/292 (92.1%),88.5 to 94.7,39/269 (14.5%),10.8 to 19.2,26/39 (66.7%),51.0 to 79.4,22/230 (9.6%),6.4 to 14.1,57.1,40.8 to 70.2
+e. Abnormal finding in the operative entry or reviewed report,292,269/292 (92.1%),88.5 to 94.7,57/269 (21.2%),16.7 to 26.5,36/57 (63.2%),50.2 to 74.5,12/212 (5.7%),3.3 to 9.6,57.5,43.9 to 69.1
+g. Excluding clinical stage cT2c,266,248/266 (93.2%),89.6 to 95.7,43/248 (17.3%),13.1 to 22.5,31/43 (72.1%),57.3 to 83.3,11/205 (5.4%),3.0 to 9.4,66.7,51.4 to 78.1
+h. Robot-assisted operations at the public hospital,177,162/177 (91.5%),86.5 to 94.8,28/162 (17.3%),12.2 to 23.8,20/28 (71.4%),52.9 to 84.7,8/134 (6.0%),3.1 to 11.3,65.5,46.2 to 79.1
+i. Operations at the private hospital,108,101/108 (93.5%),87.2 to 96.8,18/101 (17.8%),11.6 to 26.4,13/18 (72.2%),49.1 to 87.5,6/83 (7.2%),3.4 to 14.9,65.0,40.7 to 80.8

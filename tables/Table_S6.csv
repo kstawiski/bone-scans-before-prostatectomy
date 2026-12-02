@@ -1,0 +1,33 @@
+Risk group,Bone-scan entry,Negative,Negative 95% CI (%),Qualified negative,Qualified negative 95% CI (%),Indeterminate,Indeterminate 95% CI (%),Suspicious or present,Suspicious or present 95% CI (%),Finding could not be categorised,Finding could not be categorised 95% CI (%),Not documented,Not documented 95% CI (%),Stated not performed,Stated not performed 95% CI (%)
+All men,No finding suggesting metastasis,334/366 (91.3%),87.9 to 93.7,8/366 (2.2%),1.1 to 4.3,15/366 (4.1%),2.5 to 6.7,0/366 (0.0%),0.0 to 1.0,9/366 (2.5%),1.3 to 4.6,0/366 (0.0%),0.0 to 1.0,0/366 (0.0%),0.0 to 1.0
+All men,Benign or nonspecific focus,7/8 (87.5%),52.9 to 97.8,0/8 (0.0%),0.0 to 32.4,1/8 (12.5%),2.2 to 47.1,0/8 (0.0%),0.0 to 32.4,0/8 (0.0%),0.0 to 32.4,0/8 (0.0%),0.0 to 32.4,0/8 (0.0%),0.0 to 32.4
+All men,Equivocal,5/53 (9.4%),4.1 to 20.3,0/53 (0.0%),0.0 to 6.8,36/53 (67.9%),54.5 to 78.9,0/53 (0.0%),0.0 to 6.8,12/53 (22.6%),13.5 to 35.5,0/53 (0.0%),0.0 to 6.8,0/53 (0.0%),0.0 to 6.8
+All men,Focal uptake without a conclusion,2/17 (11.8%),3.3 to 34.3,0/17 (0.0%),0.0 to 18.4,11/17 (64.7%),41.3 to 82.7,0/17 (0.0%),0.0 to 18.4,4/17 (23.5%),9.6 to 47.3,0/17 (0.0%),0.0 to 18.4,0/17 (0.0%),0.0 to 18.4
+All men,Suspicious for metastasis,1/12 (8.3%),1.5 to 35.4,0/12 (0.0%),0.0 to 24.2,6/12 (50.0%),25.4 to 74.6,2/12 (16.7%),4.7 to 44.8,3/12 (25.0%),8.9 to 53.2,0/12 (0.0%),0.0 to 24.2,0/12 (0.0%),0.0 to 24.2
+All men,No bone scan recorded,2/56 (3.6%),1.0 to 12.1,2/56 (3.6%),1.0 to 12.1,0/56 (0.0%),0.0 to 6.4,1/56 (1.8%),0.3 to 9.4,8/56 (14.3%),7.4 to 25.7,42/56 (75.0%),62.3 to 84.5,1/56 (1.8%),0.3 to 9.4
+All men,No bone scan result recorded,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,1/1 (100.0%),20.7 to 100.0,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3
+All men,Bone scan stated as not performed,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,1/1 (100.0%),20.7 to 100.0
+Low or favourable intermediate risk,No finding suggesting metastasis,201/218 (92.2%),87.9 to 95.1,4/218 (1.8%),0.7 to 4.6,10/218 (4.6%),2.5 to 8.2,0/218 (0.0%),0.0 to 1.7,3/218 (1.4%),0.5 to 4.0,0/218 (0.0%),0.0 to 1.7,0/218 (0.0%),0.0 to 1.7
+Low or favourable intermediate risk,Benign or nonspecific focus,4/4 (100.0%),51.0 to 100.0,0/4 (0.0%),0.0 to 49.0,0/4 (0.0%),0.0 to 49.0,0/4 (0.0%),0.0 to 49.0,0/4 (0.0%),0.0 to 49.0,0/4 (0.0%),0.0 to 49.0,0/4 (0.0%),0.0 to 49.0
+Low or favourable intermediate risk,Equivocal,5/30 (16.7%),7.3 to 33.6,0/30 (0.0%),0.0 to 11.4,17/30 (56.7%),39.2 to 72.6,0/30 (0.0%),0.0 to 11.4,8/30 (26.7%),14.2 to 44.4,0/30 (0.0%),0.0 to 11.4,0/30 (0.0%),0.0 to 11.4
+Low or favourable intermediate risk,Focal uptake without a conclusion,2/8 (25.0%),7.1 to 59.1,0/8 (0.0%),0.0 to 32.4,5/8 (62.5%),30.6 to 86.3,0/8 (0.0%),0.0 to 32.4,1/8 (12.5%),2.2 to 47.1,0/8 (0.0%),0.0 to 32.4,0/8 (0.0%),0.0 to 32.4
+Low or favourable intermediate risk,Suspicious for metastasis,1/9 (11.1%),2.0 to 43.5,0/9 (0.0%),0.0 to 29.9,4/9 (44.4%),18.9 to 73.3,2/9 (22.2%),6.3 to 54.7,2/9 (22.2%),6.3 to 54.7,0/9 (0.0%),0.0 to 29.9,0/9 (0.0%),0.0 to 29.9
+Low or favourable intermediate risk,No bone scan recorded,0/21 (0.0%),0.0 to 15.5,0/21 (0.0%),0.0 to 15.5,0/21 (0.0%),0.0 to 15.5,0/21 (0.0%),0.0 to 15.5,3/21 (14.3%),5.0 to 34.6,18/21 (85.7%),65.4 to 95.0,0/21 (0.0%),0.0 to 15.5
+Low or favourable intermediate risk,No bone scan result recorded,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,1/1 (100.0%),20.7 to 100.0,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3
+Low or favourable intermediate risk,Bone scan stated as not performed,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,1/1 (100.0%),20.7 to 100.0
+Higher risk,No finding suggesting metastasis,115/128 (89.8%),83.4 to 94.0,3/128 (2.3%),0.8 to 6.7,5/128 (3.9%),1.7 to 8.8,0/128 (0.0%),0.0 to 2.9,5/128 (3.9%),1.7 to 8.8,0/128 (0.0%),0.0 to 2.9,0/128 (0.0%),0.0 to 2.9
+Higher risk,Benign or nonspecific focus,2/3 (66.7%),20.8 to 93.9,0/3 (0.0%),0.0 to 56.1,1/3 (33.3%),6.1 to 79.2,0/3 (0.0%),0.0 to 56.1,0/3 (0.0%),0.0 to 56.1,0/3 (0.0%),0.0 to 56.1,0/3 (0.0%),0.0 to 56.1
+Higher risk,Equivocal,0/21 (0.0%),0.0 to 15.5,0/21 (0.0%),0.0 to 15.5,18/21 (85.7%),65.4 to 95.0,0/21 (0.0%),0.0 to 15.5,3/21 (14.3%),5.0 to 34.6,0/21 (0.0%),0.0 to 15.5,0/21 (0.0%),0.0 to 15.5
+Higher risk,Focal uptake without a conclusion,0/9 (0.0%),0.0 to 29.9,0/9 (0.0%),0.0 to 29.9,6/9 (66.7%),35.4 to 87.9,0/9 (0.0%),0.0 to 29.9,3/9 (33.3%),12.1 to 64.6,0/9 (0.0%),0.0 to 29.9,0/9 (0.0%),0.0 to 29.9
+Higher risk,Suspicious for metastasis,0/2 (0.0%),0.0 to 65.8,0/2 (0.0%),0.0 to 65.8,1/2 (50.0%),9.5 to 90.5,0/2 (0.0%),0.0 to 65.8,1/2 (50.0%),9.5 to 90.5,0/2 (0.0%),0.0 to 65.8,0/2 (0.0%),0.0 to 65.8
+Higher risk,No bone scan recorded,2/33 (6.1%),1.7 to 19.6,2/33 (6.1%),1.7 to 19.6,0/33 (0.0%),0.0 to 10.4,1/33 (3.0%),0.5 to 15.3,5/33 (15.2%),6.7 to 30.9,22/33 (66.7%),49.6 to 80.2,1/33 (3.0%),0.5 to 15.3
+Higher risk,No bone scan result recorded,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,
+Higher risk,Bone scan stated as not performed,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,
+Risk not classifiable,No finding suggesting metastasis,18/20 (90.0%),69.9 to 97.2,1/20 (5.0%),0.9 to 23.6,0/20 (0.0%),0.0 to 16.1,0/20 (0.0%),0.0 to 16.1,1/20 (5.0%),0.9 to 23.6,0/20 (0.0%),0.0 to 16.1,0/20 (0.0%),0.0 to 16.1
+Risk not classifiable,Benign or nonspecific focus,1/1 (100.0%),20.7 to 100.0,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3
+Risk not classifiable,Equivocal,0/2 (0.0%),0.0 to 65.8,0/2 (0.0%),0.0 to 65.8,1/2 (50.0%),9.5 to 90.5,0/2 (0.0%),0.0 to 65.8,1/2 (50.0%),9.5 to 90.5,0/2 (0.0%),0.0 to 65.8,0/2 (0.0%),0.0 to 65.8
+Risk not classifiable,Focal uptake without a conclusion,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,
+Risk not classifiable,Suspicious for metastasis,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,1/1 (100.0%),20.7 to 100.0,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3,0/1 (0.0%),0.0 to 79.3
+Risk not classifiable,No bone scan recorded,0/2 (0.0%),0.0 to 65.8,0/2 (0.0%),0.0 to 65.8,0/2 (0.0%),0.0 to 65.8,0/2 (0.0%),0.0 to 65.8,0/2 (0.0%),0.0 to 65.8,2/2 (100.0%),34.2 to 100.0,0/2 (0.0%),0.0 to 65.8
+Risk not classifiable,No bone scan result recorded,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,
+Risk not classifiable,Bone scan stated as not performed,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,,0/0,

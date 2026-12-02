@@ -1,0 +1,19 @@
+Examination and denominator,Finding or status,Bone-scan assignment rule,All men,All men 95% CI (%),Low or favourable intermediate risk,Low or favourable intermediate risk 95% CI (%),Higher risk,Higher risk 95% CI (%),Risk not classifiable,Risk not classifiable 95% CI (%)
+Bone-scan entry among all men,No finding suggesting metastasis,Negative for skeletal metastasis without a benign or nonspecific focus,366/514 (71.2%),67.1 to 75.0,218/292 (74.7%),69.4 to 79.3,128/196 (65.3%),58.4 to 71.6,20/26 (76.9%),57.9 to 89.0
+Bone-scan entry among all men,Benign or nonspecific focus,"Negative conclusion with a benign, stable or nonspecific focus",8/514 (1.6%),0.8 to 3.0,4/292 (1.4%),0.5 to 3.5,3/196 (1.5%),0.5 to 4.4,1/26 (3.8%),0.7 to 18.9
+Bone-scan entry among all men,Equivocal,Uncertain cause or a recommendation for verification,53/514 (10.3%),8.0 to 13.2,30/292 (10.3%),7.3 to 14.3,21/196 (10.7%),7.1 to 15.8,2/26 (7.7%),2.1 to 24.1
+Bone-scan entry among all men,Focal uptake without a conclusion,Focal uptake described without an interpretation,17/514 (3.3%),2.1 to 5.2,8/292 (2.7%),1.4 to 5.3,9/196 (4.6%),2.4 to 8.5,0/26 (0.0%),0.0 to 12.9
+Bone-scan entry among all men,Suspicious for metastasis,"Skeletal metastasis reported, considered possible or suspected",12/514 (2.3%),1.3 to 4.0,9/292 (3.1%),1.6 to 5.8,2/196 (1.0%),0.3 to 3.6,1/26 (3.8%),0.7 to 18.9
+Bone-scan entry among all men,No bone scan recorded,,56/514 (10.9%),8.5 to 13.9,21/292 (7.2%),4.8 to 10.7,33/196 (16.8%),12.2 to 22.7,2/26 (7.7%),2.1 to 24.1
+Bone-scan entry among all men,No bone scan result recorded,,1/514 (0.2%),0.0 to 1.1,1/292 (0.3%),0.1 to 1.9,0/196 (0.0%),0.0 to 1.9,0/26 (0.0%),0.0 to 12.9
+Bone-scan entry among all men,Bone scan stated as not performed,,1/514 (0.2%),0.0 to 1.1,1/292 (0.3%),0.1 to 1.9,0/196 (0.0%),0.0 to 1.9,0/26 (0.0%),0.0 to 12.9
+"PET entry before timing exclusions, among all men",Negative,,113/514 (22.0%),18.6 to 25.8,52/292 (17.8%),13.8 to 22.6,57/196 (29.1%),23.2 to 35.8,4/26 (15.4%),6.2 to 33.5
+"PET entry before timing exclusions, among all men",Positive,,17/514 (3.3%),2.1 to 5.2,6/292 (2.1%),0.9 to 4.4,11/196 (5.6%),3.2 to 9.8,0/26 (0.0%),0.0 to 12.9
+"PET entry before timing exclusions, among all men",Narrative result,,20/514 (3.9%),2.5 to 5.9,10/292 (3.4%),1.9 to 6.2,9/196 (4.6%),2.4 to 8.5,1/26 (3.8%),0.7 to 18.9
+"PET entry before timing exclusions, among all men",No clear interpretation,,3/514 (0.6%),0.2 to 1.7,0/292 (0.0%),0.0 to 1.3,3/196 (1.5%),0.5 to 4.4,0/26 (0.0%),0.0 to 12.9
+"PET entry before timing exclusions, among all men",No result recorded,,3/514 (0.6%),0.2 to 1.7,0/292 (0.0%),0.0 to 1.3,3/196 (1.5%),0.5 to 4.4,0/26 (0.0%),0.0 to 12.9
+"PET entry before timing exclusions, among all men",No PET recorded,,358/514 (69.6%),65.5 to 73.5,224/292 (76.7%),71.5 to 81.2,113/196 (57.7%),50.7 to 64.4,21/26 (80.8%),62.1 to 91.5
+PET skeletal result among men with PET,No skeletal lesion,,140/153 (91.5%),86.0 to 95.0,61/67 (91.0%),81.8 to 95.8,74/81 (91.4%),83.2 to 95.8,5/5 (100.0%),56.6 to 100.0
+PET skeletal result among men with PET,Equivocal skeletal lesion,,7/153 (4.6%),2.2 to 9.1,5/67 (7.5%),3.2 to 16.3,2/81 (2.5%),0.7 to 8.6,0/5 (0.0%),0.0 to 43.4
+PET skeletal result among men with PET,Skeletal metastasis reported or suspected,,3/153 (2.0%),0.7 to 5.6,1/67 (1.5%),0.3 to 8.0,2/81 (2.5%),0.7 to 8.6,0/5 (0.0%),0.0 to 43.4
+PET skeletal result among men with PET,No result recorded,,3/153 (2.0%),0.7 to 5.6,0/67 (0.0%),0.0 to 5.4,3/81 (3.7%),1.3 to 10.3,0/5 (0.0%),0.0 to 43.4
