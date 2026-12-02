@@ -59,13 +59,13 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 |---|---|---|---|---|---|
 | Men | `men` | 514 | 292 | 196 | 26 |
 | Bone scan performed | `bone_scan_performed` | 456/514 (88.7%) [85.7 to 91.2] | 269/292 (92.1%) [88.5 to 94.7] | 163/196 (83.2%) [77.3 to 87.8] | 24/26 (92.3%) [75.9 to 97.9] |
-| PET performed | `PET_performed` | 153/514 (29.8%) [26.0 to 33.9] | 67/292 (22.9%) [18.5 to 28.1] | 81/196 (41.3%) [34.7 to 48.3] | 5/26 (19.2%) [8.5 to 37.9] |
-| Any skeletal imaging | `any_skeletal_imaging` | 509/514 (99.0%) [97.7 to 99.6] | 288/292 (98.6%) [96.5 to 99.5] | 195/196 (99.5%) [97.2 to 99.9] | 26/26 (100.0%) [87.1 to 100.0] |
-| PET among men without a bone scan | `PET_among_men_without_bone_scan` | 53/58 (91.4%) [81.4 to 96.3] | 19/23 (82.6%) [62.9 to 93.0] | 32/33 (97.0%) [84.7 to 99.5] | 2/2 (100.0%) [34.2 to 100.0] |
-| Bone scan only | `pattern.bone_scan_only` | 356/514 (69.3%) [65.1 to 73.1] | 221/292 (75.7%) [70.5 to 80.3] | 114/196 (58.2%) [51.2 to 64.8] | 21/26 (80.8%) [62.1 to 91.5] |
-| Bone scan and PET | `pattern.bone_scan_and_pet` | 100/514 (19.5%) [16.3 to 23.1] | 48/292 (16.4%) [12.6 to 21.1] | 49/196 (25.0%) [19.5 to 31.5] | 3/26 (11.5%) [4.0 to 29.0] |
-| PET only | `pattern.pet_only` | 53/514 (10.3%) [8.0 to 13.2] | 19/292 (6.5%) [4.2 to 9.9] | 32/196 (16.3%) [11.8 to 22.1] | 2/26 (7.7%) [2.1 to 24.1] |
-| Neither | `pattern.neither` | 5/514 (1.0%) [0.4 to 2.3] | 4/292 (1.4%) [0.5 to 3.5] | 1/196 (0.5%) [0.1 to 2.8] | 0/26 (0.0%) [0.0 to 12.9] |
+| PET performed | `PET_performed` | 156/514 (30.4%) [26.5 to 34.5] | 68/292 (23.3%) [18.8 to 28.5] | 83/196 (42.3%) [35.6 to 49.3] | 5/26 (19.2%) [8.5 to 37.9] |
+| Any skeletal imaging | `any_skeletal_imaging` | 511/514 (99.4%) [98.3 to 99.8] | 289/292 (99.0%) [97.0 to 99.6] | 196/196 (100.0%) [98.1 to 100.0] | 26/26 (100.0%) [87.1 to 100.0] |
+| PET among men without a bone scan | `PET_among_men_without_bone_scan` | 55/58 (94.8%) [85.9 to 98.2] | 20/23 (87.0%) [67.9 to 95.5] | 33/33 (100.0%) [89.6 to 100.0] | 2/2 (100.0%) [34.2 to 100.0] |
+| Bone scan only | `pattern.bone_scan_only` | 355/514 (69.1%) [64.9 to 72.9] | 221/292 (75.7%) [70.5 to 80.3] | 113/196 (57.7%) [50.7 to 64.4] | 21/26 (80.8%) [62.1 to 91.5] |
+| Bone scan and PET | `pattern.bone_scan_and_pet` | 101/514 (19.6%) [16.4 to 23.3] | 48/292 (16.4%) [12.6 to 21.1] | 50/196 (25.5%) [19.9 to 32.0] | 3/26 (11.5%) [4.0 to 29.0] |
+| PET only | `pattern.pet_only` | 55/514 (10.7%) [8.3 to 13.7] | 20/292 (6.8%) [4.5 to 10.3] | 33/196 (16.8%) [12.2 to 22.7] | 2/26 (7.7%) [2.1 to 24.1] |
+| Neither | `pattern.neither` | 3/514 (0.6%) [0.2 to 1.7] | 3/292 (1.0%) [0.4 to 3.0] | 0/196 (0.0%) [0.0 to 1.9] | 0/26 (0.0%) [0.0 to 12.9] |
 
 ### Risk groups
 
@@ -73,13 +73,13 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 |---|---|---|---|---|---|---|---|---|
 | Men | `men` | 123 | 169 | 92 | 71 | 14 | 19 | 26 |
 | Bone scan performed | `bone_scan_performed` | 119/123 (96.7%) [91.9 to 98.7] | 150/169 (88.8%) [83.1 to 92.7] | 82/92 (89.1%) [81.1 to 94.0] | 57/71 (80.3%) [69.6 to 87.9] | 10/14 (71.4%) [45.4 to 88.3] | 14/19 (73.7%) [51.2 to 88.2] | 24/26 (92.3%) [75.9 to 97.9] |
-| PET performed | `PET_performed` | 21/123 (17.1%) [11.4 to 24.7] | 46/169 (27.2%) [21.1 to 34.4] | 33/92 (35.9%) [26.8 to 46.1] | 31/71 (43.7%) [32.7 to 55.2] | 9/14 (64.3%) [38.8 to 83.7] | 8/19 (42.1%) [23.1 to 63.7] | 5/26 (19.2%) [8.5 to 37.9] |
-| Any skeletal imaging | `any_skeletal_imaging` | 123/123 (100.0%) [97.0 to 100.0] | 165/169 (97.6%) [94.1 to 99.1] | 92/92 (100.0%) [96.0 to 100.0] | 71/71 (100.0%) [94.9 to 100.0] | 14/14 (100.0%) [78.5 to 100.0] | 18/19 (94.7%) [75.4 to 99.1] | 26/26 (100.0%) [87.1 to 100.0] |
-| PET among men without a bone scan | `PET_among_men_without_bone_scan` | 4/4 (100.0%) [51.0 to 100.0] | 15/19 (78.9%) [56.7 to 91.5] | 10/10 (100.0%) [72.2 to 100.0] | 14/14 (100.0%) [78.5 to 100.0] | 4/4 (100.0%) [51.0 to 100.0] | 4/5 (80.0%) [37.6 to 96.4] | 2/2 (100.0%) [34.2 to 100.0] |
-| Bone scan only | `pattern.bone_scan_only` | 102/123 (82.9%) [75.3 to 88.6] | 119/169 (70.4%) [63.1 to 76.8] | 59/92 (64.1%) [53.9 to 73.2] | 40/71 (56.3%) [44.8 to 67.3] | 5/14 (35.7%) [16.3 to 61.2] | 10/19 (52.6%) [31.7 to 72.7] | 21/26 (80.8%) [62.1 to 91.5] |
-| Bone scan and PET | `pattern.bone_scan_and_pet` | 17/123 (13.8%) [8.8 to 21.0] | 31/169 (18.3%) [13.2 to 24.9] | 23/92 (25.0%) [17.3 to 34.7] | 17/71 (23.9%) [15.5 to 35.0] | 5/14 (35.7%) [16.3 to 61.2] | 4/19 (21.1%) [8.5 to 43.3] | 3/26 (11.5%) [4.0 to 29.0] |
-| PET only | `pattern.pet_only` | 4/123 (3.3%) [1.3 to 8.1] | 15/169 (8.9%) [5.5 to 14.1] | 10/92 (10.9%) [6.0 to 18.9] | 14/71 (19.7%) [12.1 to 30.4] | 4/14 (28.6%) [11.7 to 54.6] | 4/19 (21.1%) [8.5 to 43.3] | 2/26 (7.7%) [2.1 to 24.1] |
-| Neither | `pattern.neither` | 0/123 (0.0%) [0.0 to 3.0] | 4/169 (2.4%) [0.9 to 5.9] | 0/92 (0.0%) [0.0 to 4.0] | 0/71 (0.0%) [0.0 to 5.1] | 0/14 (0.0%) [0.0 to 21.5] | 1/19 (5.3%) [0.9 to 24.6] | 0/26 (0.0%) [0.0 to 12.9] |
+| PET performed | `PET_performed` | 21/123 (17.1%) [11.4 to 24.7] | 47/169 (27.8%) [21.6 to 35.0] | 33/92 (35.9%) [26.8 to 46.1] | 32/71 (45.1%) [34.0 to 56.6] | 9/14 (64.3%) [38.8 to 83.7] | 9/19 (47.4%) [27.3 to 68.3] | 5/26 (19.2%) [8.5 to 37.9] |
+| Any skeletal imaging | `any_skeletal_imaging` | 123/123 (100.0%) [97.0 to 100.0] | 166/169 (98.2%) [94.9 to 99.4] | 92/92 (100.0%) [96.0 to 100.0] | 71/71 (100.0%) [94.9 to 100.0] | 14/14 (100.0%) [78.5 to 100.0] | 19/19 (100.0%) [83.2 to 100.0] | 26/26 (100.0%) [87.1 to 100.0] |
+| PET among men without a bone scan | `PET_among_men_without_bone_scan` | 4/4 (100.0%) [51.0 to 100.0] | 16/19 (84.2%) [62.4 to 94.5] | 10/10 (100.0%) [72.2 to 100.0] | 14/14 (100.0%) [78.5 to 100.0] | 4/4 (100.0%) [51.0 to 100.0] | 5/5 (100.0%) [56.6 to 100.0] | 2/2 (100.0%) [34.2 to 100.0] |
+| Bone scan only | `pattern.bone_scan_only` | 102/123 (82.9%) [75.3 to 88.6] | 119/169 (70.4%) [63.1 to 76.8] | 59/92 (64.1%) [53.9 to 73.2] | 39/71 (54.9%) [43.4 to 66.0] | 5/14 (35.7%) [16.3 to 61.2] | 10/19 (52.6%) [31.7 to 72.7] | 21/26 (80.8%) [62.1 to 91.5] |
+| Bone scan and PET | `pattern.bone_scan_and_pet` | 17/123 (13.8%) [8.8 to 21.0] | 31/169 (18.3%) [13.2 to 24.9] | 23/92 (25.0%) [17.3 to 34.7] | 18/71 (25.4%) [16.7 to 36.6] | 5/14 (35.7%) [16.3 to 61.2] | 4/19 (21.1%) [8.5 to 43.3] | 3/26 (11.5%) [4.0 to 29.0] |
+| PET only | `pattern.pet_only` | 4/123 (3.3%) [1.3 to 8.1] | 16/169 (9.5%) [5.9 to 14.8] | 10/92 (10.9%) [6.0 to 18.9] | 14/71 (19.7%) [12.1 to 30.4] | 4/14 (28.6%) [11.7 to 54.6] | 5/19 (26.3%) [11.8 to 48.8] | 2/26 (7.7%) [2.1 to 24.1] |
+| Neither | `pattern.neither` | 0/123 (0.0%) [0.0 to 3.0] | 3/169 (1.8%) [0.6 to 5.1] | 0/92 (0.0%) [0.0 to 4.0] | 0/71 (0.0%) [0.0 to 5.1] | 0/14 (0.0%) [0.0 to 21.5] | 0/19 (0.0%) [0.0 to 16.8] | 0/26 (0.0%) [0.0 to 12.9] |
 
 ### Bone scan performed by hospital, year and platform
 
@@ -100,7 +100,7 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 |---|---|---|
 | Bone scan performed | 9.0 [3.1 to 15.4], 269/292 vs 163/196 | `imaging.risk_group_differences_A_minus_B.bone_scan_performed` |
 | Abnormal finding among men with a bone scan | -2.2 [-10.1 to 5.2], 47/269 vs 32/163 | `imaging.risk_group_differences_A_minus_B.abnormal_among_bone_scans` |
-| PET performed | -18.4 [-26.7 to -10.0], 67/292 vs 81/196 | `imaging.risk_group_differences_A_minus_B.PET_performed` |
+| PET performed | -19.1 [-27.4 to -10.6], 68/292 vs 83/196 | `imaging.risk_group_differences_A_minus_B.PET_performed` |
 | PET among men with an abnormal bone scan | -5.8 [-23.6 to 14.2], 34/47 vs 25/32 | `imaging.risk_group_differences_A_minus_B.PET_after_abnormal_bone_scan` |
 
 ## 3. Bone-scan findings
@@ -150,42 +150,42 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 
 | Measure | JSON key suffix | All men `pet_with_bone_scan.overall` | Low or favourable intermediate risk `pet_with_bone_scan.A` | Higher risk `pet_with_bone_scan.B` | Risk not classifiable `pet_with_bone_scan.not_classifiable` |
 |---|---|---|---|---|---|
-| All men | `overall.PET_performed` | 153/514 (29.8%) [26.0 to 33.9] | 67/292 (22.9%) [18.5 to 28.1] | 81/196 (41.3%) [34.7 to 48.3] | 5/26 (19.2%) [8.5 to 37.9] |
-| Men with a bone scan | `among_registry_bone_scans.PET_performed` | 100/456 (21.9%) [18.4 to 26.0] | 48/269 (17.8%) [13.7 to 22.9] | 49/163 (30.1%) [23.5 to 37.5] | 3/24 (12.5%) [4.3 to 31.0] |
-| No finding suggesting metastasis | `by_bone_class.NEG.PET_performed` | 35/366 (9.6%) [7.0 to 13.0] | 13/218 (6.0%) [3.5 to 9.9] | 22/128 (17.2%) [11.6 to 24.7] | 0/20 (0.0%) [0.0 to 16.1] |
+| All men | `overall.PET_performed` | 156/514 (30.4%) [26.5 to 34.5] | 68/292 (23.3%) [18.8 to 28.5] | 83/196 (42.3%) [35.6 to 49.3] | 5/26 (19.2%) [8.5 to 37.9] |
+| Men with a bone scan | `among_registry_bone_scans.PET_performed` | 101/456 (22.1%) [18.6 to 26.2] | 48/269 (17.8%) [13.7 to 22.9] | 50/163 (30.7%) [24.1 to 38.1] | 3/24 (12.5%) [4.3 to 31.0] |
+| No finding suggesting metastasis | `by_bone_class.NEG.PET_performed` | 36/366 (9.8%) [7.2 to 13.3] | 13/218 (6.0%) [3.5 to 9.9] | 23/128 (18.0%) [12.3 to 25.5] | 0/20 (0.0%) [0.0 to 16.1] |
 | Benign or nonspecific focus | `by_bone_class.BEN.PET_performed` | 4/8 (50.0%) [21.5 to 78.5] | 1/4 (25.0%) [4.6 to 69.9] | 2/3 (66.7%) [20.8 to 93.9] | 1/1 (100.0%) [20.7 to 100.0] |
 | Equivocal | `by_bone_class.EQV.PET_performed` | 35/53 (66.0%) [52.6 to 77.3] | 19/30 (63.3%) [45.5 to 78.1] | 15/21 (71.4%) [50.0 to 86.2] | 1/2 (50.0%) [9.5 to 90.5] |
 | Focal uptake without a conclusion | `by_bone_class.FOC.PET_performed` | 16/17 (94.1%) [73.0 to 99.0] | 8/8 (100.0%) [67.6 to 100.0] | 8/9 (88.9%) [56.5 to 98.0] | 0/0 |
 | Suspicious for metastasis | `by_bone_class.SUS.PET_performed` | 10/12 (83.3%) [55.2 to 95.3] | 7/9 (77.8%) [45.3 to 93.7] | 2/2 (100.0%) [34.2 to 100.0] | 1/1 (100.0%) [20.7 to 100.0] |
-| Normal | `normal.PET_performed` | 39/374 (10.4%) [7.7 to 13.9] | 14/222 (6.3%) [3.8 to 10.3] | 24/131 (18.3%) [12.6 to 25.8] | 1/21 (4.8%) [0.8 to 22.7] |
+| Normal | `normal.PET_performed` | 40/374 (10.7%) [8.0 to 14.2] | 14/222 (6.3%) [3.8 to 10.3] | 25/131 (19.1%) [13.3 to 26.7] | 1/21 (4.8%) [0.8 to 22.7] |
 | Abnormal | `abnormal.PET_performed` | 61/82 (74.4%) [64.0 to 82.6] | 34/47 (72.3%) [58.2 to 83.1] | 25/32 (78.1%) [61.2 to 89.0] | 2/3 (66.7%) [20.8 to 93.9] |
-| Abnormal minus normal, percentage points | `difference_abnormal_minus_normal` | 64.0 [53.0 to 72.6], 61/82 vs 39/374 | 66.0 [51.4 to 77.0], 34/47 vs 14/222 | 59.8 [41.3 to 72.1], 25/32 vs 24/131 | 61.9 [12.6 to 89.4], 2/3 vs 1/21 |
+| Abnormal minus normal, percentage points | `difference_abnormal_minus_normal` | 63.7 [52.7 to 72.3], 61/82 vs 40/374 | 66.0 [51.4 to 77.0], 34/47 vs 14/222 | 59.0 [40.5 to 71.3], 25/32 vs 25/131 | 61.9 [12.6 to 89.4], 2/3 vs 1/21 |
 
 ### Tracer among men with PET
 
 | Measure | JSON key suffix | All men `pet_with_bone_scan.overall` | Low or favourable intermediate risk `pet_with_bone_scan.A` | Higher risk `pet_with_bone_scan.B` | Risk not classifiable `pet_with_bone_scan.not_classifiable` |
 |---|---|---|---|---|---|
-| PSMA | `overall.tracer.PSMA` | 80/153 (52.3%) [44.4 to 60.0] | 34/67 (50.7%) [39.1 to 62.3] | 45/81 (55.6%) [44.7 to 65.9] | 1/5 (20.0%) [3.6 to 62.4] |
-| Choline | `overall.tracer.choline` | 70/153 (45.8%) [38.1 to 53.7] | 31/67 (46.3%) [34.9 to 58.1] | 35/81 (43.2%) [33.0 to 54.1] | 4/5 (80.0%) [37.6 to 96.4] |
-| Other | `overall.tracer.other` | 1/153 (0.7%) [0.1 to 3.6] | 1/67 (1.5%) [0.3 to 8.0] | 0/81 (0.0%) [0.0 to 4.5] | 0/5 (0.0%) [0.0 to 43.4] |
-| Unknown | `overall.tracer.unknown` | 2/153 (1.3%) [0.4 to 4.6] | 1/67 (1.5%) [0.3 to 8.0] | 1/81 (1.2%) [0.2 to 6.7] | 0/5 (0.0%) [0.0 to 43.4] |
+| PSMA | `overall.tracer.PSMA` | 81/156 (51.9%) [44.1 to 59.6] | 34/68 (50.0%) [38.4 to 61.6] | 46/83 (55.4%) [44.7 to 65.6] | 1/5 (20.0%) [3.6 to 62.4] |
+| Choline | `overall.tracer.choline` | 72/156 (46.2%) [38.5 to 54.0] | 32/68 (47.1%) [35.7 to 58.8] | 36/83 (43.4%) [33.2 to 54.1] | 4/5 (80.0%) [37.6 to 96.4] |
+| Other | `overall.tracer.other` | 1/156 (0.6%) [0.1 to 3.5] | 1/68 (1.5%) [0.3 to 7.9] | 0/83 (0.0%) [0.0 to 4.4] | 0/5 (0.0%) [0.0 to 43.4] |
+| Unknown | `overall.tracer.unknown` | 2/156 (1.3%) [0.4 to 4.6] | 1/68 (1.5%) [0.3 to 7.9] | 1/83 (1.2%) [0.2 to 6.5] | 0/5 (0.0%) [0.0 to 43.4] |
 
 ### Skeletal findings among men with PET
 
 | Measure | JSON key suffix | All men `pet_with_bone_scan.overall` | Low or favourable intermediate risk `pet_with_bone_scan.A` | Higher risk `pet_with_bone_scan.B` | Risk not classifiable `pet_with_bone_scan.not_classifiable` |
 |---|---|---|---|---|---|
-| All men with PET / No skeletal lesion | `overall.skeletal_result.0` | 140/153 (91.5%) [86.0 to 95.0] | 61/67 (91.0%) [81.8 to 95.8] | 74/81 (91.4%) [83.2 to 95.8] | 5/5 (100.0%) [56.6 to 100.0] |
-| All men with PET / Equivocal skeletal lesion | `overall.skeletal_result.1` | 7/153 (4.6%) [2.2 to 9.1] | 5/67 (7.5%) [3.2 to 16.3] | 2/81 (2.5%) [0.7 to 8.6] | 0/5 (0.0%) [0.0 to 43.4] |
-| All men with PET / Skeletal metastasis reported or suspected | `overall.skeletal_result.2` | 3/153 (2.0%) [0.7 to 5.6] | 1/67 (1.5%) [0.3 to 8.0] | 2/81 (2.5%) [0.7 to 8.6] | 0/5 (0.0%) [0.0 to 43.4] |
-| All men with PET / No result recorded | `overall.skeletal_result.NA` | 3/153 (2.0%) [0.7 to 5.6] | 0/67 (0.0%) [0.0 to 5.4] | 3/81 (3.7%) [1.3 to 10.3] | 0/5 (0.0%) [0.0 to 43.4] |
-| With a bone scan / No skeletal lesion | `among_registry_bone_scans.skeletal_result.0` | 91/100 (91.0%) [83.8 to 95.2] | 42/48 (87.5%) [75.3 to 94.1] | 46/49 (93.9%) [83.5 to 97.9] | 3/3 (100.0%) [43.9 to 100.0] |
-| With a bone scan / Equivocal skeletal lesion | `among_registry_bone_scans.skeletal_result.1` | 5/100 (5.0%) [2.2 to 11.2] | 5/48 (10.4%) [4.5 to 22.2] | 0/49 (0.0%) [0.0 to 7.3] | 0/3 (0.0%) [0.0 to 56.1] |
-| With a bone scan / Skeletal metastasis reported or suspected | `among_registry_bone_scans.skeletal_result.2` | 2/100 (2.0%) [0.6 to 7.0] | 1/48 (2.1%) [0.4 to 10.9] | 1/49 (2.0%) [0.4 to 10.7] | 0/3 (0.0%) [0.0 to 56.1] |
-| With a bone scan / No result recorded | `among_registry_bone_scans.skeletal_result.NA` | 2/100 (2.0%) [0.6 to 7.0] | 0/48 (0.0%) [0.0 to 7.4] | 2/49 (4.1%) [1.1 to 13.7] | 0/3 (0.0%) [0.0 to 56.1] |
-| No finding suggesting metastasis / No skeletal lesion | `by_bone_class.NEG.skeletal_result.0` | 33/35 (94.3%) [81.4 to 98.4] | 12/13 (92.3%) [66.7 to 98.6] | 21/22 (95.5%) [78.2 to 99.2] | 0/0 |
-| No finding suggesting metastasis / Equivocal skeletal lesion | `by_bone_class.NEG.skeletal_result.1` | 1/35 (2.9%) [0.5 to 14.5] | 1/13 (7.7%) [1.4 to 33.3] | 0/22 (0.0%) [0.0 to 14.9] | 0/0 |
-| No finding suggesting metastasis / Skeletal metastasis reported or suspected | `by_bone_class.NEG.skeletal_result.2` | 0/35 (0.0%) [0.0 to 9.9] | 0/13 (0.0%) [0.0 to 22.8] | 0/22 (0.0%) [0.0 to 14.9] | 0/0 |
-| No finding suggesting metastasis / No result recorded | `by_bone_class.NEG.skeletal_result.NA` | 1/35 (2.9%) [0.5 to 14.5] | 0/13 (0.0%) [0.0 to 22.8] | 1/22 (4.5%) [0.8 to 21.8] | 0/0 |
+| All men with PET / No skeletal lesion | `overall.skeletal_result.0` | 142/156 (91.0%) [85.5 to 94.6] | 62/68 (91.2%) [82.1 to 95.9] | 75/83 (90.4%) [82.1 to 95.0] | 5/5 (100.0%) [56.6 to 100.0] |
+| All men with PET / Equivocal skeletal lesion | `overall.skeletal_result.1` | 7/156 (4.5%) [2.2 to 9.0] | 5/68 (7.4%) [3.2 to 16.1] | 2/83 (2.4%) [0.7 to 8.4] | 0/5 (0.0%) [0.0 to 43.4] |
+| All men with PET / Skeletal metastasis reported or suspected | `overall.skeletal_result.2` | 4/156 (2.6%) [1.0 to 6.4] | 1/68 (1.5%) [0.3 to 7.9] | 3/83 (3.6%) [1.2 to 10.1] | 0/5 (0.0%) [0.0 to 43.4] |
+| All men with PET / No result recorded | `overall.skeletal_result.NA` | 3/156 (1.9%) [0.7 to 5.5] | 0/68 (0.0%) [0.0 to 5.3] | 3/83 (3.6%) [1.2 to 10.1] | 0/5 (0.0%) [0.0 to 43.4] |
+| With a bone scan / No skeletal lesion | `among_registry_bone_scans.skeletal_result.0` | 92/101 (91.1%) [83.9 to 95.2] | 42/48 (87.5%) [75.3 to 94.1] | 47/50 (94.0%) [83.8 to 97.9] | 3/3 (100.0%) [43.9 to 100.0] |
+| With a bone scan / Equivocal skeletal lesion | `among_registry_bone_scans.skeletal_result.1` | 5/101 (5.0%) [2.1 to 11.1] | 5/48 (10.4%) [4.5 to 22.2] | 0/50 (0.0%) [0.0 to 7.1] | 0/3 (0.0%) [0.0 to 56.1] |
+| With a bone scan / Skeletal metastasis reported or suspected | `among_registry_bone_scans.skeletal_result.2` | 2/101 (2.0%) [0.5 to 6.9] | 1/48 (2.1%) [0.4 to 10.9] | 1/50 (2.0%) [0.4 to 10.5] | 0/3 (0.0%) [0.0 to 56.1] |
+| With a bone scan / No result recorded | `among_registry_bone_scans.skeletal_result.NA` | 2/101 (2.0%) [0.5 to 6.9] | 0/48 (0.0%) [0.0 to 7.4] | 2/50 (4.0%) [1.1 to 13.5] | 0/3 (0.0%) [0.0 to 56.1] |
+| No finding suggesting metastasis / No skeletal lesion | `by_bone_class.NEG.skeletal_result.0` | 34/36 (94.4%) [81.9 to 98.5] | 12/13 (92.3%) [66.7 to 98.6] | 22/23 (95.7%) [79.0 to 99.2] | 0/0 |
+| No finding suggesting metastasis / Equivocal skeletal lesion | `by_bone_class.NEG.skeletal_result.1` | 1/36 (2.8%) [0.5 to 14.2] | 1/13 (7.7%) [1.4 to 33.3] | 0/23 (0.0%) [0.0 to 14.3] | 0/0 |
+| No finding suggesting metastasis / Skeletal metastasis reported or suspected | `by_bone_class.NEG.skeletal_result.2` | 0/36 (0.0%) [0.0 to 9.6] | 0/13 (0.0%) [0.0 to 22.8] | 0/23 (0.0%) [0.0 to 14.3] | 0/0 |
+| No finding suggesting metastasis / No result recorded | `by_bone_class.NEG.skeletal_result.NA` | 1/36 (2.8%) [0.5 to 14.2] | 0/13 (0.0%) [0.0 to 22.8] | 1/23 (4.3%) [0.8 to 21.0] | 0/0 |
 | Benign or nonspecific focus / No skeletal lesion | `by_bone_class.BEN.skeletal_result.0` | 4/4 (100.0%) [51.0 to 100.0] | 1/1 (100.0%) [20.7 to 100.0] | 2/2 (100.0%) [34.2 to 100.0] | 1/1 (100.0%) [20.7 to 100.0] |
 | Benign or nonspecific focus / Equivocal skeletal lesion | `by_bone_class.BEN.skeletal_result.1` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/1 (0.0%) [0.0 to 79.3] |
 | Benign or nonspecific focus / Skeletal metastasis reported or suspected | `by_bone_class.BEN.skeletal_result.2` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/1 (0.0%) [0.0 to 79.3] |
@@ -202,10 +202,10 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 | Suspicious for metastasis / Equivocal skeletal lesion | `by_bone_class.SUS.skeletal_result.1` | 0/10 (0.0%) [0.0 to 27.8] | 0/7 (0.0%) [0.0 to 35.4] | 0/2 (0.0%) [0.0 to 65.8] | 0/1 (0.0%) [0.0 to 79.3] |
 | Suspicious for metastasis / Skeletal metastasis reported or suspected | `by_bone_class.SUS.skeletal_result.2` | 0/10 (0.0%) [0.0 to 27.8] | 0/7 (0.0%) [0.0 to 35.4] | 0/2 (0.0%) [0.0 to 65.8] | 0/1 (0.0%) [0.0 to 79.3] |
 | Suspicious for metastasis / No result recorded | `by_bone_class.SUS.skeletal_result.NA` | 0/10 (0.0%) [0.0 to 27.8] | 0/7 (0.0%) [0.0 to 35.4] | 0/2 (0.0%) [0.0 to 65.8] | 0/1 (0.0%) [0.0 to 79.3] |
-| Normal bone scan / No skeletal lesion | `normal.skeletal_result.0` | 37/39 (94.9%) [83.1 to 98.6] | 13/14 (92.9%) [68.5 to 98.7] | 23/24 (95.8%) [79.8 to 99.3] | 1/1 (100.0%) [20.7 to 100.0] |
-| Normal bone scan / Equivocal skeletal lesion | `normal.skeletal_result.1` | 1/39 (2.6%) [0.5 to 13.2] | 1/14 (7.1%) [1.3 to 31.5] | 0/24 (0.0%) [0.0 to 13.8] | 0/1 (0.0%) [0.0 to 79.3] |
-| Normal bone scan / Skeletal metastasis reported or suspected | `normal.skeletal_result.2` | 0/39 (0.0%) [0.0 to 9.0] | 0/14 (0.0%) [0.0 to 21.5] | 0/24 (0.0%) [0.0 to 13.8] | 0/1 (0.0%) [0.0 to 79.3] |
-| Normal bone scan / No result recorded | `normal.skeletal_result.NA` | 1/39 (2.6%) [0.5 to 13.2] | 0/14 (0.0%) [0.0 to 21.5] | 1/24 (4.2%) [0.7 to 20.2] | 0/1 (0.0%) [0.0 to 79.3] |
+| Normal bone scan / No skeletal lesion | `normal.skeletal_result.0` | 38/40 (95.0%) [83.5 to 98.6] | 13/14 (92.9%) [68.5 to 98.7] | 24/25 (96.0%) [80.5 to 99.3] | 1/1 (100.0%) [20.7 to 100.0] |
+| Normal bone scan / Equivocal skeletal lesion | `normal.skeletal_result.1` | 1/40 (2.5%) [0.4 to 12.9] | 1/14 (7.1%) [1.3 to 31.5] | 0/25 (0.0%) [0.0 to 13.3] | 0/1 (0.0%) [0.0 to 79.3] |
+| Normal bone scan / Skeletal metastasis reported or suspected | `normal.skeletal_result.2` | 0/40 (0.0%) [0.0 to 8.8] | 0/14 (0.0%) [0.0 to 21.5] | 0/25 (0.0%) [0.0 to 13.3] | 0/1 (0.0%) [0.0 to 79.3] |
+| Normal bone scan / No result recorded | `normal.skeletal_result.NA` | 1/40 (2.5%) [0.4 to 12.9] | 0/14 (0.0%) [0.0 to 21.5] | 1/25 (4.0%) [0.7 to 19.5] | 0/1 (0.0%) [0.0 to 79.3] |
 | Abnormal bone scan / No skeletal lesion | `abnormal.skeletal_result.0` | 54/61 (88.5%) [78.2 to 94.3] | 29/34 (85.3%) [69.9 to 93.6] | 23/25 (92.0%) [75.0 to 97.8] | 2/2 (100.0%) [34.2 to 100.0] |
 | Abnormal bone scan / Equivocal skeletal lesion | `abnormal.skeletal_result.1` | 4/61 (6.6%) [2.6 to 15.7] | 4/34 (11.8%) [4.7 to 26.6] | 0/25 (0.0%) [0.0 to 13.3] | 0/2 (0.0%) [0.0 to 65.8] |
 | Abnormal bone scan / Skeletal metastasis reported or suspected | `abnormal.skeletal_result.2` | 2/61 (3.3%) [0.9 to 11.2] | 1/34 (2.9%) [0.5 to 14.9] | 1/25 (4.0%) [0.7 to 19.5] | 0/2 (0.0%) [0.0 to 65.8] |
@@ -217,10 +217,10 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 
 | Measure | JSON key suffix | All men `skeletal_metastasis.overall` | Low or favourable intermediate risk `skeletal_metastasis.by_stratum.A` | Higher risk `skeletal_metastasis.by_stratum.B` | Risk not classifiable `skeletal_metastasis.by_stratum.not_classifiable` |
 |---|---|---|---|---|---|
-| Reported or suspected on either examination | `either_modality` | 15/514 (2.9%) [1.8 to 4.8] | 10/292 (3.4%) [1.9 to 6.2] | 4/196 (2.0%) [0.8 to 5.1] | 1/26 (3.8%) [0.7 to 18.9] |
+| Reported or suspected on either examination | `either_modality` | 16/514 (3.1%) [1.9 to 5.0] | 10/292 (3.4%) [1.9 to 6.2] | 5/196 (2.6%) [1.1 to 5.8] | 1/26 (3.8%) [0.7 to 18.9] |
 | Reported or suspected on both examinations | `both_modalities` | 0/514 (0.0%) [0.0 to 0.7] | 0/292 (0.0%) [0.0 to 1.3] | 0/196 (0.0%) [0.0 to 1.9] | 0/26 (0.0%) [0.0 to 12.9] |
 | Suspicious for metastasis on bone scan | `bone_scan_SUS` | 12/514 (2.3%) [1.3 to 4.0] | 9/292 (3.1%) [1.6 to 5.8] | 2/196 (1.0%) [0.3 to 3.6] | 1/26 (3.8%) [0.7 to 18.9] |
-| Skeletal metastasis reported or suspected on PET | `PET_skeletal_class_2` | 3/514 (0.6%) [0.2 to 1.7] | 1/292 (0.3%) [0.1 to 1.9] | 2/196 (1.0%) [0.3 to 3.6] | 0/26 (0.0%) [0.0 to 12.9] |
+| Skeletal metastasis reported or suspected on PET | `PET_skeletal_class_2` | 4/514 (0.8%) [0.3 to 2.0] | 1/292 (0.3%) [0.1 to 1.9] | 3/196 (1.5%) [0.5 to 4.4] | 0/26 (0.0%) [0.0 to 12.9] |
 | PET among men with a suspicious bone scan | `among_bone_scan_SUS.PET_performed` | 10/12 (83.3%) [55.2 to 95.3] | 7/9 (77.8%) [45.3 to 93.7] | 2/2 (100.0%) [34.2 to 100.0] | 1/1 (100.0%) [20.7 to 100.0] |
 | PET with a suspicious bone scan / No skeletal lesion | `among_bone_scan_SUS.skeletal_result.0` | 10/10 (100.0%) [72.2 to 100.0] | 7/7 (100.0%) [64.6 to 100.0] | 2/2 (100.0%) [34.2 to 100.0] | 1/1 (100.0%) [20.7 to 100.0] |
 | PET with a suspicious bone scan / Equivocal skeletal lesion | `among_bone_scan_SUS.skeletal_result.1` | 0/10 (0.0%) [0.0 to 27.8] | 0/7 (0.0%) [0.0 to 35.4] | 0/2 (0.0%) [0.0 to 65.8] | 0/1 (0.0%) [0.0 to 79.3] |
@@ -231,10 +231,10 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 
 | Measure | JSON key suffix | Low `skeletal_metastasis.by_risk.low` | Favourable intermediate `skeletal_metastasis.by_risk.favourable_intermediate` | Unfavourable intermediate `skeletal_metastasis.by_risk.unfavourable_intermediate` | High `skeletal_metastasis.by_risk.high` | Locally advanced `skeletal_metastasis.by_risk.locally_advanced` | Higher risk, stage not recorded `skeletal_metastasis.by_risk.higher_stage_missing` | Risk not classifiable `skeletal_metastasis.by_risk.not_classifiable` |
 |---|---|---|---|---|---|---|---|---|
-| Reported or suspected on either examination | `either_modality` | 6/123 (4.9%) [2.3 to 10.2] | 4/169 (2.4%) [0.9 to 5.9] | 2/92 (2.2%) [0.6 to 7.6] | 2/71 (2.8%) [0.8 to 9.7] | 0/14 (0.0%) [0.0 to 21.5] | 0/19 (0.0%) [0.0 to 16.8] | 1/26 (3.8%) [0.7 to 18.9] |
+| Reported or suspected on either examination | `either_modality` | 6/123 (4.9%) [2.3 to 10.2] | 4/169 (2.4%) [0.9 to 5.9] | 2/92 (2.2%) [0.6 to 7.6] | 2/71 (2.8%) [0.8 to 9.7] | 0/14 (0.0%) [0.0 to 21.5] | 1/19 (5.3%) [0.9 to 24.6] | 1/26 (3.8%) [0.7 to 18.9] |
 | Reported or suspected on both examinations | `both_modalities` | 0/123 (0.0%) [0.0 to 3.0] | 0/169 (0.0%) [0.0 to 2.2] | 0/92 (0.0%) [0.0 to 4.0] | 0/71 (0.0%) [0.0 to 5.1] | 0/14 (0.0%) [0.0 to 21.5] | 0/19 (0.0%) [0.0 to 16.8] | 0/26 (0.0%) [0.0 to 12.9] |
 | Suspicious for metastasis on bone scan | `bone_scan_SUS` | 5/123 (4.1%) [1.7 to 9.2] | 4/169 (2.4%) [0.9 to 5.9] | 2/92 (2.2%) [0.6 to 7.6] | 0/71 (0.0%) [0.0 to 5.1] | 0/14 (0.0%) [0.0 to 21.5] | 0/19 (0.0%) [0.0 to 16.8] | 1/26 (3.8%) [0.7 to 18.9] |
-| Skeletal metastasis reported or suspected on PET | `PET_skeletal_class_2` | 1/123 (0.8%) [0.1 to 4.5] | 0/169 (0.0%) [0.0 to 2.2] | 0/92 (0.0%) [0.0 to 4.0] | 2/71 (2.8%) [0.8 to 9.7] | 0/14 (0.0%) [0.0 to 21.5] | 0/19 (0.0%) [0.0 to 16.8] | 0/26 (0.0%) [0.0 to 12.9] |
+| Skeletal metastasis reported or suspected on PET | `PET_skeletal_class_2` | 1/123 (0.8%) [0.1 to 4.5] | 0/169 (0.0%) [0.0 to 2.2] | 0/92 (0.0%) [0.0 to 4.0] | 2/71 (2.8%) [0.8 to 9.7] | 0/14 (0.0%) [0.0 to 21.5] | 1/19 (5.3%) [0.9 to 24.6] | 0/26 (0.0%) [0.0 to 12.9] |
 | PET among men with a suspicious bone scan | `among_bone_scan_SUS.PET_performed` | 4/5 (80.0%) [37.6 to 96.4] | 3/4 (75.0%) [30.1 to 95.4] | 2/2 (100.0%) [34.2 to 100.0] | 0/0 | 0/0 | 0/0 | 1/1 (100.0%) [20.7 to 100.0] |
 | PET with a suspicious bone scan / No skeletal lesion | `among_bone_scan_SUS.skeletal_result.0` | 4/4 (100.0%) [51.0 to 100.0] | 3/3 (100.0%) [43.9 to 100.0] | 2/2 (100.0%) [34.2 to 100.0] | 0/0 | 0/0 | 0/0 | 1/1 (100.0%) [20.7 to 100.0] |
 | PET with a suspicious bone scan / Equivocal skeletal lesion | `among_bone_scan_SUS.skeletal_result.1` | 0/4 (0.0%) [0.0 to 49.0] | 0/3 (0.0%) [0.0 to 56.1] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 | 0/0 | 0/0 | 0/1 (0.0%) [0.0 to 79.3] |
@@ -245,22 +245,22 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 
 | Measure | JSON key suffix | All men `skeletal_metastasis.overall.among_PET_skeletal_class_2` | Low or favourable intermediate risk `skeletal_metastasis.by_stratum.A.among_PET_skeletal_class_2` | Higher risk `skeletal_metastasis.by_stratum.B.among_PET_skeletal_class_2` | Risk not classifiable `skeletal_metastasis.by_stratum.not_classifiable.among_PET_skeletal_class_2` |
 |---|---|---|---|---|---|
-| Bone scan performed | `bone_scan_performed` | 2/3 (66.7%) [20.8 to 93.9] | 1/1 (100.0%) [20.7 to 100.0] | 1/2 (50.0%) [9.5 to 90.5] | 0/0 |
-| Low | `risk_group.low` | 1/3 (33.3%) [6.1 to 79.2] | 1/1 (100.0%) [20.7 to 100.0] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| Favourable intermediate | `risk_group.favourable_intermediate` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| Unfavourable intermediate | `risk_group.unfavourable_intermediate` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| High | `risk_group.high` | 2/3 (66.7%) [20.8 to 93.9] | 0/1 (0.0%) [0.0 to 79.3] | 2/2 (100.0%) [34.2 to 100.0] | 0/0 |
-| Locally advanced | `risk_group.locally_advanced` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| Higher risk, stage not recorded | `risk_group.higher_stage_missing` | 0/3 (0.0%) [0.0 to 56.1] | — | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| Risk not classifiable | `risk_group.not_classifiable` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| No finding suggesting metastasis | `registry_bone_class.NEG` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| Benign or nonspecific focus | `registry_bone_class.BEN` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| Equivocal | `registry_bone_class.EQV` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| Focal uptake without a conclusion | `registry_bone_class.FOC` | 2/3 (66.7%) [20.8 to 93.9] | 1/1 (100.0%) [20.7 to 100.0] | 1/2 (50.0%) [9.5 to 90.5] | 0/0 |
-| Suspicious for metastasis | `registry_bone_class.SUS` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| No bone scan recorded | `registry_bone_class.NOENTRY` | 1/3 (33.3%) [6.1 to 79.2] | 0/1 (0.0%) [0.0 to 79.3] | 1/2 (50.0%) [9.5 to 90.5] | 0/0 |
-| No bone scan result recorded | `registry_bone_class.NORESULT` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
-| Bone scan stated as not performed | `registry_bone_class.NOTDONE` | 0/3 (0.0%) [0.0 to 56.1] | 0/1 (0.0%) [0.0 to 79.3] | 0/2 (0.0%) [0.0 to 65.8] | 0/0 |
+| Bone scan performed | `bone_scan_performed` | 2/4 (50.0%) [15.0 to 85.0] | 1/1 (100.0%) [20.7 to 100.0] | 1/3 (33.3%) [6.1 to 79.2] | 0/0 |
+| Low | `risk_group.low` | 1/4 (25.0%) [4.6 to 69.9] | 1/1 (100.0%) [20.7 to 100.0] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| Favourable intermediate | `risk_group.favourable_intermediate` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| Unfavourable intermediate | `risk_group.unfavourable_intermediate` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| High | `risk_group.high` | 2/4 (50.0%) [15.0 to 85.0] | 0/1 (0.0%) [0.0 to 79.3] | 2/3 (66.7%) [20.8 to 93.9] | 0/0 |
+| Locally advanced | `risk_group.locally_advanced` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| Higher risk, stage not recorded | `risk_group.higher_stage_missing` | 1/4 (25.0%) [4.6 to 69.9] | — | 1/3 (33.3%) [6.1 to 79.2] | 0/0 |
+| Risk not classifiable | `risk_group.not_classifiable` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| No finding suggesting metastasis | `registry_bone_class.NEG` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| Benign or nonspecific focus | `registry_bone_class.BEN` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| Equivocal | `registry_bone_class.EQV` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| Focal uptake without a conclusion | `registry_bone_class.FOC` | 2/4 (50.0%) [15.0 to 85.0] | 1/1 (100.0%) [20.7 to 100.0] | 1/3 (33.3%) [6.1 to 79.2] | 0/0 |
+| Suspicious for metastasis | `registry_bone_class.SUS` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| No bone scan recorded | `registry_bone_class.NOENTRY` | 2/4 (50.0%) [15.0 to 85.0] | 0/1 (0.0%) [0.0 to 79.3] | 2/3 (66.7%) [20.8 to 93.9] | 0/0 |
+| No bone scan result recorded | `registry_bone_class.NORESULT` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
+| Bone scan stated as not performed | `registry_bone_class.NOTDONE` | 0/4 (0.0%) [0.0 to 49.0] | 0/1 (0.0%) [0.0 to 79.3] | 0/3 (0.0%) [0.0 to 56.1] | 0/0 |
 
 ## 6. Imaging and skeletal findings per 100 men at low or favourable intermediate risk
 
@@ -268,7 +268,7 @@ Operations from January 2024 to February 2026 (`cohort.period_start_month`, `coh
 |---|---|---|
 | Bone scan | 269/292 (92.1%) [88.5 to 94.7] | `stratum_A_per_100.registry_bone_scan` |
 | Abnormal bone scan | 47/292 (16.1%) [12.3 to 20.7] | `stratum_A_per_100.registry_abnormal_bone_scan` |
-| PET | 67/292 (22.9%) [18.5 to 28.1] | `stratum_A_per_100.PET_performed` |
+| PET | 68/292 (23.3%) [18.8 to 28.5] | `stratum_A_per_100.PET_performed` |
 | PET with an abnormal bone scan | 34/292 (11.6%) [8.5 to 15.8] | `stratum_A_per_100.PET_after_abnormal_bone_scan` |
 | Equivocal skeletal lesion | 5/292 (1.7%) [0.7 to 3.9] | `stratum_A_per_100.PET_equivocal_skeletal_class_1` |
 | Skeletal metastasis reported or suspected | 1/292 (0.3%) [0.1 to 1.9] | `stratum_A_per_100.PET_suspicious_skeletal_class_2` |

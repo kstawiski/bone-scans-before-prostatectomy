@@ -1,7 +1,7 @@
 # Analysis plan: skeletal staging imaging before radical prostatectomy
 
 Written on 2 December 2026 after an exploratory examination of the database release. The exploration was open;
-this plan fixes what the article reports. Five amendments of the same day follow the plan, each with its reason.
+this plan fixes what the article reports. Six amendments of the same day follow the plan, each with its reason.
 Where the code is more specific than the plan, the code governs. Reporting guideline: STROBE (cohort).
 
 ## Question
@@ -168,3 +168,31 @@ A median with its quartiles is given only for five or more men, and a difference
 have five or more, so that no single man's value can be derived from the published results. One summary is
 affected (the interval from diagnostic PSA to surgery in two unclassified men with an abnormal scan); no reported
 result changes.
+
+## Amendment 6 (2 December 2026, clinical-record check)
+
+Reason: the registry cannot show the order of bone scan and PET, why PET was ordered, how
+men without a recorded bone scan were staged, whether whole-body MRI was used, and how a skeletal finding on PET was
+assessed before surgery.
+
+- Clinical-record check. For three groups of the main cohort the hospital and clinic records were read: the 82 men
+  with an abnormal bone-scan entry, the men in whom PET reported or suspected a skeletal metastasis, and the 54
+  robot-assisted operations without a registry bone scan. Recorded per man, only where a document states it: day of
+  the last bone scan before the operation and day of PET (days from the operation), the order of the two, whether a
+  note names the scan as the reason for PET, other imaging of the scan finding, the recorded reason for the scan,
+  and for the third group whether a bone scan, a PET before the operation or whole-body MRI is documented.
+  Each table was read twice from separately built dossiers, with language models as an aid, and every
+  disagreement was settled in the documents.
+- The per-man tables are study-coded and restricted (`source_check/`, not public); `scripts/ms9_source_check.py` writes the counts to
+  `results/source_check.json`. The order is counted among men with an abnormal scan and a registry PET.
+- The registry classes are unchanged. Where a scan report in the records concludes more or less than the registry
+  entry, the class stays that of the entry and the report is described.
+- Timing of PET. The database dates one PET per man, and its label `postoperative` excluded three registry PET
+  entries from the primary analysis. The records of all three were read: in each the label describes another PET
+  than the one the registry records, a later one in two men. Two registry entries match a PET dated before the operation
+  and one matches no dated examination. `source_check/pet_timing_record_check.csv` holds the timing of the registry
+  entry for these three men and the analysis applies it, so the three entries count as PET, in the primary analysis and in
+  sensitivity c; the primary PET rule is otherwise unchanged and the timing audit keeps the label as stored. PET rises from 153 to 156 men (low or favourable intermediate risk 67 to 68, higher risk 81
+  to 83) and the men in whom PET reported or suspected a skeletal metastasis from 3 to 4. Bone-scan counts, the
+  abnormal scans and PET by scan finding at low or favourable intermediate risk do not change.
+- The sentence on men per 100 (analysis 6) is no longer reported in the text; its counts stay in the results.

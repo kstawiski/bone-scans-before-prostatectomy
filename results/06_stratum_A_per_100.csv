@@ -2,7 +2,7 @@ key,type,n,N,pct,ci_low,ci_high,n_1,N_1,n_0,N_0,difference_pp,median,q1,q3,cohor
 stratum_A_per_100.bone_scan_performed,proportion,269,292,92.123288,88.458414,94.694231,,,,,,,,,,,,,,,,,,,
 stratum_A_per_100.registry_bone_scan,proportion,269,292,92.123288,88.458414,94.694231,,,,,,,,,,,,,,,,,,,
 stratum_A_per_100.registry_abnormal_bone_scan,proportion,47,292,16.09589,12.325429,20.746832,,,,,,,,,,,,,,,,,,,
-stratum_A_per_100.PET_performed,proportion,67,292,22.945205,18.492225,28.100791,,,,,,,,,,,,,,,,,,,
+stratum_A_per_100.PET_performed,proportion,68,292,23.287671,18.805746,28.463308,,,,,,,,,,,,,,,,,,,
 stratum_A_per_100.PET_after_abnormal_bone_scan,proportion,34,292,11.643836,8.453127,15.830643,,,,,,,,,,,,,,,,,,,
 stratum_A_per_100.PET_equivocal_skeletal_class_1,proportion,5,292,1.712329,0.733566,3.945109,,,,,,,,,,,,,,,,,,,
 stratum_A_per_100.PET_suspicious_skeletal_class_2,proportion,1,292,0.342466,0.060479,1.914044,,,,,,,,,,,,,,,,,,,

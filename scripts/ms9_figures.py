@@ -3,6 +3,7 @@
 
 import argparse
 import json
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
 import matplotlib
@@ -155,6 +156,12 @@ def branch(axis, parent, main, side):
     flow_line(axis, (side_x, joint), (side_x, side_top), primary=False)
 
 
+def percent(result, digits=0):
+    """Percentage of a stored proportion, rounded half up as in the tables."""
+    quantum = Decimal(1).scaleb(-digits)
+    return f"{Decimal(repr(float(result['pct']))).quantize(quantum, rounding=ROUND_HALF_UP)}%"
+
+
 def count_group(result, categories):
     return [(label, result[key]["n"]) for key, label in categories.items()]
 
@@ -223,12 +230,13 @@ def flow_figure(results, output):
     for bounds in (no_bone, normal_box, no_pet):
         flow_box(axis, bounds, primary=False)
     centred_text(axis, root, f"{total} men at low or favourable intermediate risk")
-    centred_text(axis, bone, f"Bone scan recorded: {scanned}")
+    centred_text(axis, bone, f"Bone scan recorded: {scanned} ({percent(scan['registry_recorded'])})")
     centred_text(axis, no_bone, f"No bone scan recorded: {not_scanned}", primary=False,
                  detail=f"(PET in {no_scan_pet['n']})")
-    centred_text(axis, normal_box, f"Normal: {normal} (PET in {normal_pet})", primary=False)
-    display_list(axis, abnormal_box, f"Abnormal: {abnormal}", abnormal_findings)
-    centred_text(axis, pet_box, f"PET recorded: {abnormal_pet}")
+    centred_text(axis, normal_box, f"Normal: {normal}", primary=False,
+                 detail=f"(PET in {normal_pet}, {percent(pet['normal']['PET_performed'])})")
+    display_list(axis, abnormal_box, f"Abnormal: {abnormal} ({percent(scan['abnormal'], 1)})", abnormal_findings)
+    centred_text(axis, pet_box, f"PET recorded: {abnormal_pet} ({percent(pet['abnormal']['PET_performed'])})")
     centred_text(axis, no_pet, f"No PET recorded: {abnormal_no_pet}", primary=False)
     display_list(axis, result_box, "PET skeletal result", shown_results, spacing=0.179)
     save(figure, output, "Figure_2")

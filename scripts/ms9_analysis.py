@@ -30,6 +30,7 @@ from statsmodels.tools.sm_exceptions import (
 
 DATABASE = Path("analysis.duckdb")  # restricted database release 1.1; pass its location with --database
 ROOT = Path(__file__).resolve().parent.parent
+TIMING_CHECK = ROOT / "source_check" / "pet_timing_record_check.csv"  # restricted per-man table of the record check
 SEED = 20261202
 RESAMPLES = 2000
 MIN_MEN_FOR_QUANTILES = 5  # below this, quartiles would give away single values
@@ -173,7 +174,8 @@ JOIN_COUNTS_SQL = """
 """
 
 COHORT_SQL = """
-    SELECT date_trunc('month', p.surgery_date) AS surgery_month,
+    SELECT p.master_patient_id AS man,
+           date_trunc('month', p.surgery_date) AS surgery_month,
            extract(year FROM p.surgery_date)::INTEGER AS year,
            nullif(trim(p.eau_risk), '') AS risk,
            p.age, p.psa_preop, p.biopsy_isup,
@@ -204,6 +206,29 @@ COHORT_SQL = """
     WHERE p.country = 'Poland'
     ORDER BY p.master_patient_id
 """
+
+def record_checked_timing(late, men, checks):
+    """Timing of the registry PET where the clinical records show that the database label describes another PET.
+
+    The database dates one PET per man. The clinical-record check read every registry PET entry that the database
+    labels postoperative; the restricted table gives the timing of the examination the registry entry describes.
+    """
+    with TIMING_CHECK.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    table = {row["master_patient_id"]: row["registry_pet_timing"] for row in rows}
+    if len(table) != len(rows) or not set(table.values()) <= {"preoperative", "postoperative", "undated_or_unanchored"}:
+        raise ValueError("PET timing table has duplicate men or an unknown timing")
+    labelled = late.registry_pet & late.pet_timing.eq("postoperative").fillna(False)
+    check(checks, "registry_PET_labelled_postoperative_by_database", int(labelled.sum()), 3)
+    check(checks, "registry_PET_labelled_postoperative_not_in_record_check",
+          int((labelled & ~men.isin(table)).sum()), 0)
+    check(checks, "record_check_rows_outside_labelled_men", len(set(table) - set(men.loc[labelled])), 0)
+    checked = men.map(table)
+    timing = late.pet_timing.mask(labelled & checked.notna(), checked)
+    check(checks, "registry_PET_timing_changed_by_record_check",
+          int((labelled & checked.notna() & checked.ne("postoperative")).sum()), 3)
+    return timing
+
 
 # Registry result and tracer are intentionally separate inputs. The tracer in
 # the release defines the tracer analysis, even when the registry cell differs.
@@ -287,6 +312,7 @@ def prepare_data(database, checks):
     check(checks, "US_arm_count", usa_total, 659, required=False)
     check(checks, "US_arm_unassessed_scan_count", usa_unassessed, 564, required=False)
 
+    men = data.pop("man")
     months = data.pop("surgery_month").dt.to_period("M")
     main_months = months.ge(MAIN_START)
     late = data.loc[main_months].copy()
@@ -367,6 +393,8 @@ def prepare_data(database, checks):
     late["abnormal"] = late.bone_class.isin(ABNORMAL)
     late["normal"] = late.bone_class.isin(NORMAL)
     late["bone"] = late.registry_bone
+    late["pet_timing_database"] = late.pet_timing  # the label as stored, kept for the timing audit
+    late["pet_timing"] = record_checked_timing(late, men.loc[late.index], checks)
     late["pet"] = late.registry_pet & ~late.pet_timing.eq("postoperative").fillna(False)
     late["pet_skeletal"] = late.mapped_pet_skeletal.where(late.pet, "no_registry_entry")
     return late, earlier, (int(usa_unassessed), int(usa_total))
@@ -810,7 +838,8 @@ def abnormal_model(data):
 
 def sensitivity_results(data):
     a = data.loc[data.stratum.eq("A")]
-    postoperative = data.pet_timing.eq("postoperative").fillna(False)
+    # A PET in any record counts unless the database labels it postoperative; a counted registry PET stays counted.
+    postoperative = data.pet_timing_database.eq("postoperative").fillna(False) & ~data.pet
     eligible_release_pet = data.release_pet & ~postoperative
     any_record = data.assign(
         bone=data.release_bone, pet=eligible_release_pet,
@@ -963,7 +992,7 @@ def verify_anchors(data, results, checks):
             {key: overall_release_pattern[key]["n"] for key in PATTERNS},
             dict(zip(PATTERNS, (325, 144, 43, 2), strict=True)),
         ),
-        "anchor_A_primary_PET": ([a["PET_performed"][k] for k in ("n", "N")], [67, 292]),
+        "anchor_A_primary_PET": ([a["PET_performed"][k] for k in ("n", "N")], [68, 292]),
         "anchor_A_primary_PET_among_abnormal": (
             [pet["abnormal"]["PET_performed"][k] for k in ("n", "N")], [34, 47],
         ),
@@ -992,7 +1021,7 @@ def verify_anchors(data, results, checks):
             [anchors_c["imaging"]["overall"]["bone_scan_performed"][k] for k in ("n", "N")], [272, 292],
         ),
         "anchor_c_PET": (
-            [anchors_c["imaging"]["overall"]["PET_performed"][k] for k in ("n", "N")], [70, 292],
+            [anchors_c["imaging"]["overall"]["PET_performed"][k] for k in ("n", "N")], [71, 292],
         ),
         "anchor_c_PET_among_abnormal": (
             [anchors_c["pet_with_bone_scan"]["abnormal"]["PET_performed"][k] for k in ("n", "N")], [34, 47],
@@ -1002,7 +1031,7 @@ def verify_anchors(data, results, checks):
         ),
         "anchor_c_postoperative_PET_excluded": (
             [anchors_c["definition_audit"]["postoperative_PET_excluded_among_all_PET_in_any_record"][k]
-             for k in ("n", "N")], [8, 78],
+             for k in ("n", "N")], [7, 78],
         ),
         "anchor_c_bone_scan_difference_A_minus_B": (
             c_comparison["bone_scan_performed"],
@@ -1012,10 +1041,10 @@ def verify_anchors(data, results, checks):
         "anchor_c_B_imaging": (
             {"men": c_b["men"], "bone_scan": c_b["bone_scan_performed"]["n"],
              "PET": c_b["PET_performed"]["n"], **{key: c_b["pattern"][key]["n"] for key in PATTERNS}},
-            {"men": 196, "bone_scan": 173, "PET": 96, "bone_scan_only": 100, "bone_scan_and_pet": 73,
+            {"men": 196, "bone_scan": 173, "PET": 98, "bone_scan_only": 98, "bone_scan_and_pet": 75,
              "pet_only": 23, "neither": 0},
         ),
-        "anchor_c_B_postoperative_PET_excluded": (
+        "anchor_B_release_PET_labelled_postoperative": (
             [b_postoperative_pet[k] for k in ("n", "N")], [8, 104],
         ),
         "anchor_higher_stage_missing_by_criterion": (
@@ -1036,9 +1065,9 @@ def verify_anchors(data, results, checks):
         observed = [half_up(psa[key], 2) for key in ("median", "q1", "q3")]
         check(checks, f"anchor_{group}_highest_PSA_median_q1_q3", observed, expected)
     for group, level, expected_imaging, expected_findings in (
-        ("higher_stage_missing", "by_risk", (19, 14, 8, 4, 4, 1), (1, 13, 11, 2, 1, 0, 0)),
+        ("higher_stage_missing", "by_risk", (19, 14, 9, 4, 5, 0), (1, 13, 11, 2, 1, 0, 0)),
         ("not_classifiable", "by_risk", (26, 24, 5, 3, 2, 0), (3, 21, 20, 1, 2, 0, 1)),
-        ("B", "by_stratum", (196, 163, 81, 49, 32, 1), (32, 131)),
+        ("B", "by_stratum", (196, 163, 83, 50, 33, 0), (32, 131)),
     ):
         imaging = results["imaging"][level][group]
         measures = {
@@ -1082,8 +1111,8 @@ def analyze(data, earlier, usa, checks):
     imaging["risk_group_differences_A_minus_B"] = compare_groups(groups["A"], groups["B"])
     imaging["PET_timing_audit"] = {
         key: {
-            "postoperative_among_release_PET": fraction(part.loc[part.release_pet].pet_timing.eq("postoperative")),
-            "postoperative_among_registry_PET": fraction(part.loc[part.registry_pet].pet_timing.eq("postoperative")),
+            "postoperative_among_release_PET": fraction(part.loc[part.release_pet].pet_timing_database.eq("postoperative")),
+            "postoperative_among_registry_PET": fraction(part.loc[part.registry_pet].pet_timing_database.eq("postoperative")),
         }
         for key, part in groups.items()
     }

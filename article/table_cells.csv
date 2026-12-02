@@ -88,11 +88,11 @@ Table_2,Low,PET only,4 (3.3),imaging/by_risk/low/pattern/pet_only
 Table_2,Low,Neither,0 (0.0),imaging/by_risk/low/pattern/neither
 Table_2,Favourable intermediate,Men,169,imaging/by_risk/favourable_intermediate/men
 Table_2,Favourable intermediate,Bone scan,150 (88.8),imaging/by_risk/favourable_intermediate/bone_scan_performed
-Table_2,Favourable intermediate,PET,46 (27.2),imaging/by_risk/favourable_intermediate/PET_performed
+Table_2,Favourable intermediate,PET,47 (27.8),imaging/by_risk/favourable_intermediate/PET_performed
 Table_2,Favourable intermediate,Bone scan only,119 (70.4),imaging/by_risk/favourable_intermediate/pattern/bone_scan_only
 Table_2,Favourable intermediate,Bone scan and PET,31 (18.3),imaging/by_risk/favourable_intermediate/pattern/bone_scan_and_pet
-Table_2,Favourable intermediate,PET only,15 (8.9),imaging/by_risk/favourable_intermediate/pattern/pet_only
-Table_2,Favourable intermediate,Neither,4 (2.4),imaging/by_risk/favourable_intermediate/pattern/neither
+Table_2,Favourable intermediate,PET only,16 (9.5),imaging/by_risk/favourable_intermediate/pattern/pet_only
+Table_2,Favourable intermediate,Neither,3 (1.8),imaging/by_risk/favourable_intermediate/pattern/neither
 Table_2,Unfavourable intermediate,Men,92,imaging/by_risk/unfavourable_intermediate/men
 Table_2,Unfavourable intermediate,Bone scan,82 (89.1),imaging/by_risk/unfavourable_intermediate/bone_scan_performed
 Table_2,Unfavourable intermediate,PET,33 (35.9),imaging/by_risk/unfavourable_intermediate/PET_performed
@@ -102,9 +102,9 @@ Table_2,Unfavourable intermediate,PET only,10 (10.9),imaging/by_risk/unfavourabl
 Table_2,Unfavourable intermediate,Neither,0 (0.0),imaging/by_risk/unfavourable_intermediate/pattern/neither
 Table_2,High,Men,71,imaging/by_risk/high/men
 Table_2,High,Bone scan,57 (80.3),imaging/by_risk/high/bone_scan_performed
-Table_2,High,PET,31 (43.7),imaging/by_risk/high/PET_performed
-Table_2,High,Bone scan only,40 (56.3),imaging/by_risk/high/pattern/bone_scan_only
-Table_2,High,Bone scan and PET,17 (23.9),imaging/by_risk/high/pattern/bone_scan_and_pet
+Table_2,High,PET,32 (45.1),imaging/by_risk/high/PET_performed
+Table_2,High,Bone scan only,39 (54.9),imaging/by_risk/high/pattern/bone_scan_only
+Table_2,High,Bone scan and PET,18 (25.4),imaging/by_risk/high/pattern/bone_scan_and_pet
 Table_2,High,PET only,14 (19.7),imaging/by_risk/high/pattern/pet_only
 Table_2,High,Neither,0 (0.0),imaging/by_risk/high/pattern/neither
 Table_2,Locally advanced,Men,14,imaging/by_risk/locally_advanced/men
@@ -116,11 +116,11 @@ Table_2,Locally advanced,PET only,4 (28.6),imaging/by_risk/locally_advanced/patt
 Table_2,Locally advanced,Neither,0 (0.0),imaging/by_risk/locally_advanced/pattern/neither
 Table_2,"Higher risk, stage not recorded",Men,19,imaging/by_risk/higher_stage_missing/men
 Table_2,"Higher risk, stage not recorded",Bone scan,14 (73.7),imaging/by_risk/higher_stage_missing/bone_scan_performed
-Table_2,"Higher risk, stage not recorded",PET,8 (42.1),imaging/by_risk/higher_stage_missing/PET_performed
+Table_2,"Higher risk, stage not recorded",PET,9 (47.4),imaging/by_risk/higher_stage_missing/PET_performed
 Table_2,"Higher risk, stage not recorded",Bone scan only,10 (52.6),imaging/by_risk/higher_stage_missing/pattern/bone_scan_only
 Table_2,"Higher risk, stage not recorded",Bone scan and PET,4 (21.1),imaging/by_risk/higher_stage_missing/pattern/bone_scan_and_pet
-Table_2,"Higher risk, stage not recorded",PET only,4 (21.1),imaging/by_risk/higher_stage_missing/pattern/pet_only
-Table_2,"Higher risk, stage not recorded",Neither,1 (5.3),imaging/by_risk/higher_stage_missing/pattern/neither
+Table_2,"Higher risk, stage not recorded",PET only,5 (26.3),imaging/by_risk/higher_stage_missing/pattern/pet_only
+Table_2,"Higher risk, stage not recorded",Neither,0 (0.0),imaging/by_risk/higher_stage_missing/pattern/neither
 Table_2,Not classifiable,Men,26,imaging/by_risk/not_classifiable/men
 Table_2,Not classifiable,Bone scan,24 (92.3),imaging/by_risk/not_classifiable/bone_scan_performed
 Table_2,Not classifiable,PET,5 (19.2),imaging/by_risk/not_classifiable/PET_performed
@@ -130,25 +130,25 @@ Table_2,Not classifiable,PET only,2 (7.7),imaging/by_risk/not_classifiable/patte
 Table_2,Not classifiable,Neither,0 (0.0),imaging/by_risk/not_classifiable/pattern/neither
 Table_2,Low or favourable intermediate,Men,292,imaging/by_stratum/A/men
 Table_2,Low or favourable intermediate,Bone scan,269 (92.1),imaging/by_stratum/A/bone_scan_performed
-Table_2,Low or favourable intermediate,PET,67 (22.9),imaging/by_stratum/A/PET_performed
+Table_2,Low or favourable intermediate,PET,68 (23.3),imaging/by_stratum/A/PET_performed
 Table_2,Low or favourable intermediate,Bone scan only,221 (75.7),imaging/by_stratum/A/pattern/bone_scan_only
 Table_2,Low or favourable intermediate,Bone scan and PET,48 (16.4),imaging/by_stratum/A/pattern/bone_scan_and_pet
-Table_2,Low or favourable intermediate,PET only,19 (6.5),imaging/by_stratum/A/pattern/pet_only
-Table_2,Low or favourable intermediate,Neither,4 (1.4),imaging/by_stratum/A/pattern/neither
+Table_2,Low or favourable intermediate,PET only,20 (6.8),imaging/by_stratum/A/pattern/pet_only
+Table_2,Low or favourable intermediate,Neither,3 (1.0),imaging/by_stratum/A/pattern/neither
 Table_2,Higher risk,Men,196,imaging/by_stratum/B/men
 Table_2,Higher risk,Bone scan,163 (83.2),imaging/by_stratum/B/bone_scan_performed
-Table_2,Higher risk,PET,81 (41.3),imaging/by_stratum/B/PET_performed
-Table_2,Higher risk,Bone scan only,114 (58.2),imaging/by_stratum/B/pattern/bone_scan_only
-Table_2,Higher risk,Bone scan and PET,49 (25.0),imaging/by_stratum/B/pattern/bone_scan_and_pet
-Table_2,Higher risk,PET only,32 (16.3),imaging/by_stratum/B/pattern/pet_only
-Table_2,Higher risk,Neither,1 (0.5),imaging/by_stratum/B/pattern/neither
+Table_2,Higher risk,PET,83 (42.3),imaging/by_stratum/B/PET_performed
+Table_2,Higher risk,Bone scan only,113 (57.7),imaging/by_stratum/B/pattern/bone_scan_only
+Table_2,Higher risk,Bone scan and PET,50 (25.5),imaging/by_stratum/B/pattern/bone_scan_and_pet
+Table_2,Higher risk,PET only,33 (16.8),imaging/by_stratum/B/pattern/pet_only
+Table_2,Higher risk,Neither,0 (0.0),imaging/by_stratum/B/pattern/neither
 Table_2,All men,Men,514,imaging/overall/men
 Table_2,All men,Bone scan,456 (88.7),imaging/overall/bone_scan_performed
-Table_2,All men,PET,153 (29.8),imaging/overall/PET_performed
-Table_2,All men,Bone scan only,356 (69.3),imaging/overall/pattern/bone_scan_only
-Table_2,All men,Bone scan and PET,100 (19.5),imaging/overall/pattern/bone_scan_and_pet
-Table_2,All men,PET only,53 (10.3),imaging/overall/pattern/pet_only
-Table_2,All men,Neither,5 (1.0),imaging/overall/pattern/neither
+Table_2,All men,PET,156 (30.4),imaging/overall/PET_performed
+Table_2,All men,Bone scan only,355 (69.1),imaging/overall/pattern/bone_scan_only
+Table_2,All men,Bone scan and PET,101 (19.6),imaging/overall/pattern/bone_scan_and_pet
+Table_2,All men,PET only,55 (10.7),imaging/overall/pattern/pet_only
+Table_2,All men,Neither,3 (0.6),imaging/overall/pattern/neither
 Table_3,Normal,"Scans, n (%)",222 (82.5),bone_scan/by_stratum/A/normal
 Table_3,Normal,"PET recorded, n (%)",14 (6.3),pet_with_bone_scan/A/normal/PET_performed
 Table_3,Normal,"PET: no skeletal lesion, n",13,pet_with_bone_scan/A/normal/skeletal_result/0
@@ -192,14 +192,14 @@ Table_3,  Suspicious for metastasis,"PET: equivocal skeletal lesion, n",0,pet_wi
 Table_3,  Suspicious for metastasis,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/A/by_bone_class/SUS/skeletal_result/2
 Table_3,  Suspicious for metastasis,"PET: no skeletal result recorded, n",0,pet_with_bone_scan/A/by_bone_class/SUS/skeletal_result/NA+no_registry_entry
 Table_3,Normal,"Scans, n (%)",131 (80.4),bone_scan/by_stratum/B/normal
-Table_3,Normal,"PET recorded, n (%)",24 (18.3),pet_with_bone_scan/B/normal/PET_performed
-Table_3,Normal,"PET: no skeletal lesion, n",23,pet_with_bone_scan/B/normal/skeletal_result/0
+Table_3,Normal,"PET recorded, n (%)",25 (19.1),pet_with_bone_scan/B/normal/PET_performed
+Table_3,Normal,"PET: no skeletal lesion, n",24,pet_with_bone_scan/B/normal/skeletal_result/0
 Table_3,Normal,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/normal/skeletal_result/1
 Table_3,Normal,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/B/normal/skeletal_result/2
 Table_3,Normal,"PET: no skeletal result recorded, n",1,pet_with_bone_scan/B/normal/skeletal_result/NA+no_registry_entry
 Table_3,  No finding suggesting metastasis,"Scans, n (%)",128 (78.5),bone_scan/by_stratum/B/class/NEG
-Table_3,  No finding suggesting metastasis,"PET recorded, n (%)",22 (17.2),pet_with_bone_scan/B/by_bone_class/NEG/PET_performed
-Table_3,  No finding suggesting metastasis,"PET: no skeletal lesion, n",21,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/0
+Table_3,  No finding suggesting metastasis,"PET recorded, n (%)",23 (18.0),pet_with_bone_scan/B/by_bone_class/NEG/PET_performed
+Table_3,  No finding suggesting metastasis,"PET: no skeletal lesion, n",22,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/0
 Table_3,  No finding suggesting metastasis,"PET: equivocal skeletal lesion, n",0,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/1
 Table_3,  No finding suggesting metastasis,"PET: skeletal metastasis reported or suspected, n",0,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/2
 Table_3,  No finding suggesting metastasis,"PET: no skeletal result recorded, n",1,pet_with_bone_scan/B/by_bone_class/NEG/skeletal_result/NA+no_registry_entry

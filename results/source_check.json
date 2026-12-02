@@ -1,0 +1,259 @@
+{
+ "abnormal_bone_scan": {
+  "overall": {
+   "men": 82,
+   "men_with_records": 78,
+   "men_with_registry_PET": 61,
+   "both_examinations_dated": {
+    "n": 30,
+    "N": 61,
+    "pct": 49.180328
+   },
+   "bone_scan_first": {
+    "n": 26,
+    "N": 30,
+    "pct": 86.666667
+   },
+   "PET_first": {
+    "n": 4,
+    "N": 30,
+    "pct": 13.333333
+   },
+   "same_day": {
+    "n": 0,
+    "N": 30,
+    "pct": 0.0
+   },
+   "PET_before_operation_dated": {
+    "n": 33,
+    "N": 61,
+    "pct": 54.098361
+   },
+   "only_dated_PET_after_operation": {
+    "n": 1,
+    "N": 61,
+    "pct": 1.639344
+   },
+   "PET_before_operation_dated_without_registry_PET": {
+    "n": 0,
+    "N": 21,
+    "pct": 0.0
+   },
+   "note_names_scan_as_reason_for_PET": {
+    "n": 15,
+    "N": 61,
+    "pct": 24.590164
+   },
+   "note_gives_other_reason_for_PET": {
+    "n": 2,
+    "N": 61,
+    "pct": 3.278689
+   },
+   "other_imaging_of_finding_documented": {
+    "n": 1,
+    "N": 82,
+    "pct": 1.219512
+   },
+   "reason_for_scan_recorded": {
+    "n": 21,
+    "N": 82,
+    "pct": 25.609756
+   },
+   "reason_staging_workup": {
+    "n": 21,
+    "N": 82,
+    "pct": 25.609756
+   },
+   "reason_symptom": {
+    "n": 0,
+    "N": 82,
+    "pct": 0.0
+   }
+  },
+  "A": {
+   "men": 47,
+   "men_with_records": 45,
+   "men_with_registry_PET": 34,
+   "both_examinations_dated": {
+    "n": 15,
+    "N": 34,
+    "pct": 44.117647
+   },
+   "bone_scan_first": {
+    "n": 13,
+    "N": 15,
+    "pct": 86.666667
+   },
+   "PET_first": {
+    "n": 2,
+    "N": 15,
+    "pct": 13.333333
+   },
+   "same_day": {
+    "n": 0,
+    "N": 15,
+    "pct": 0.0
+   },
+   "PET_before_operation_dated": {
+    "n": 17,
+    "N": 34,
+    "pct": 50.0
+   },
+   "only_dated_PET_after_operation": {
+    "n": 0,
+    "N": 34,
+    "pct": 0.0
+   },
+   "PET_before_operation_dated_without_registry_PET": {
+    "n": 0,
+    "N": 13,
+    "pct": 0.0
+   },
+   "note_names_scan_as_reason_for_PET": {
+    "n": 9,
+    "N": 34,
+    "pct": 26.470588
+   },
+   "note_gives_other_reason_for_PET": {
+    "n": 1,
+    "N": 34,
+    "pct": 2.941176
+   },
+   "other_imaging_of_finding_documented": {
+    "n": 1,
+    "N": 47,
+    "pct": 2.12766
+   },
+   "reason_for_scan_recorded": {
+    "n": 10,
+    "N": 47,
+    "pct": 21.276596
+   },
+   "reason_staging_workup": {
+    "n": 10,
+    "N": 47,
+    "pct": 21.276596
+   },
+   "reason_symptom": {
+    "n": 0,
+    "N": 47,
+    "pct": 0.0
+   }
+  },
+  "B": {
+   "men": 32,
+   "men_with_records": 30,
+   "men_with_registry_PET": 25,
+   "both_examinations_dated": {
+    "n": 14,
+    "N": 25,
+    "pct": 56.0
+   },
+   "bone_scan_first": {
+    "n": 12,
+    "N": 14,
+    "pct": 85.714286
+   },
+   "PET_first": {
+    "n": 2,
+    "N": 14,
+    "pct": 14.285714
+   },
+   "same_day": {
+    "n": 0,
+    "N": 14,
+    "pct": 0.0
+   },
+   "PET_before_operation_dated": {
+    "n": 15,
+    "N": 25,
+    "pct": 60.0
+   },
+   "only_dated_PET_after_operation": {
+    "n": 1,
+    "N": 25,
+    "pct": 4.0
+   },
+   "PET_before_operation_dated_without_registry_PET": {
+    "n": 0,
+    "N": 7,
+    "pct": 0.0
+   },
+   "note_names_scan_as_reason_for_PET": {
+    "n": 6,
+    "N": 25,
+    "pct": 24.0
+   },
+   "note_gives_other_reason_for_PET": {
+    "n": 1,
+    "N": 25,
+    "pct": 4.0
+   },
+   "other_imaging_of_finding_documented": {
+    "n": 0,
+    "N": 32,
+    "pct": 0.0
+   },
+   "reason_for_scan_recorded": {
+    "n": 9,
+    "N": 32,
+    "pct": 28.125
+   },
+   "reason_staging_workup": {
+    "n": 9,
+    "N": 32,
+    "pct": 28.125
+   },
+   "reason_symptom": {
+    "n": 0,
+    "N": 32,
+    "pct": 0.0
+   }
+  }
+ },
+ "robot_assisted_without_registry_bone_scan": {
+  "men": 54,
+  "men_with_records": 49,
+  "bone_scan_before_operation_documented": {
+   "n": 2,
+   "N": 49,
+   "pct": 4.081633
+  },
+  "PET_before_operation_reported": {
+   "n": 39,
+   "N": 49,
+   "pct": 79.591837
+  },
+  "PET_referral_only": {
+   "n": 5,
+   "N": 49,
+   "pct": 10.204082
+  },
+  "PET_in_registry_only": {
+   "n": 4,
+   "N": 49,
+   "pct": 8.163265
+  },
+  "no_staging_examination_named": {
+   "n": 1,
+   "N": 49,
+   "pct": 2.040816
+  },
+  "whole_body_MRI_documented": {
+   "n": 1,
+   "N": 49,
+   "pct": 2.040816
+  }
+ },
+ "PET_with_skeletal_metastasis_reported_or_suspected": {
+  "men": 4,
+  "without_registry_bone_scan": 2,
+  "no_bone_scan_before_operation_documented": 2,
+  "registry_focal_uptake_without_conclusion": 2,
+  "scan_report_may_be_metastases": 1,
+  "scan_report_disseminated_disease": 1,
+  "laparoscopic": 1,
+  "spine_MRI_ordered_result_not_recorded": 1,
+  "no_assessment_before_operation_recorded": 3
+ }
+}
