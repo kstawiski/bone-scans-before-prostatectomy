@@ -181,8 +181,8 @@ assessed before surgery.
   the last bone scan before the operation and day of PET (days from the operation), the order of the two, whether a
   note names the scan as the reason for PET, other imaging of the scan finding, the recorded reason for the scan,
   and for the third group whether a bone scan, a PET before the operation or whole-body MRI is documented.
-  Each table was read twice from separately built dossiers, with language models as an aid, and every
-  disagreement was settled in the documents.
+  Each table was read twice from separately built dossiers, and every disagreement was settled in the
+  documents.
 - The per-man tables are study-coded and restricted (`source_check/`, not public); `scripts/ms9_source_check.py` writes the counts to
   `results/source_check.json`. The order is counted among men with an abnormal scan and a registry PET.
 - The registry classes are unchanged. Where a scan report in the records concludes more or less than the registry
