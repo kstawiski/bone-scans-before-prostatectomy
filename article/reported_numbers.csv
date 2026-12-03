@@ -1,5 +1,6 @@
 token,printed,source,source_value
 all_men,514,cohort/descriptive/overall/men,514
+robot_n,485,=(cohort/descriptive/overall/platform/da Vinci#n)+(cohort/descriptive/overall/platform/Versius#n),485
 A_scan_n,269,bone_scan/by_stratum/A/registry_recorded#n,269
 A_men,292,imaging/by_stratum/A/men,292
 A_scan_pct,92,bone_scan/by_stratum/A/registry_recorded#pct,92.123288
@@ -19,6 +20,7 @@ A_pet_norm_n,14,pet_with_bone_scan/A/normal/PET_performed#n,14
 A_norm_n,222,bone_scan/by_stratum/A/normal#n,222
 A_pet_norm_pct,6,pet_with_bone_scan/A/normal/PET_performed#pct,6.306306
 A_pet_abn_skel0,29,pet_with_bone_scan/A/abnormal/skeletal_result/0#n,29
+A_pet_abn_n,34,pet_with_bone_scan/A/abnormal/PET_performed#n,34
 A_scan_n,269,bone_scan/by_stratum/A/registry_recorded#n,269
 all_scan_n,456,imaging/overall/bone_scan_performed#n,456
 A_share_scans_pct,59,stratum_A_per_100/share_of_all_registry_bone_scans#pct,58.991228
@@ -115,8 +117,10 @@ A_pet_abn_psma,16,pet_with_bone_scan/A/abnormal/tracer/PSMA#n,16
 A_pet_abn_skel0,29,pet_with_bone_scan/A/abnormal/skeletal_result/0#n,29
 A_pet_abn_skel1,4,pet_with_bone_scan/A/abnormal/skeletal_result/1#n,4
 A_pet_abn_skel2,1,pet_with_bone_scan/A/abnormal/skeletal_result/2#n,1
+sc_abn_men,82,source_check/abnormal_bone_scan/overall/men,82
 sc_abn_pet,61,source_check/abnormal_bone_scan/overall/men_with_registry_PET,61
 sc_pet_before,33,source_check/abnormal_bone_scan/overall/PET_before_operation_dated#n,33
+sc_abn_pet,61,source_check/abnormal_bone_scan/overall/men_with_registry_PET,61
 sc_pet_after,1,source_check/abnormal_bone_scan/overall/only_dated_PET_after_operation#n,1
 sc_dated,30,source_check/abnormal_bone_scan/overall/both_examinations_dated#n,30
 sc_scan_first,26,source_check/abnormal_bone_scan/overall/bone_scan_first#n,26
@@ -148,8 +152,6 @@ A_eqv_pct0,11,bone_scan/by_stratum/A/class/EQV#pct,11.152416
 sc_scan_first,26,source_check/abnormal_bone_scan/overall/bone_scan_first#n,26
 sc_dated,30,source_check/abnormal_bone_scan/overall/both_examinations_dated#n,30
 sc_reason,15,source_check/abnormal_bone_scan/overall/note_names_scan_as_reason_for_PET#n,15
-A_scan_n,269,bone_scan/by_stratum/A/registry_recorded#n,269
-all_scan_n,456,imaging/overall/bone_scan_performed#n,456
 all_petonly_n,55,imaging/overall/pattern/pet_only#n,55
 fir_scan_pct,89,imaging/by_risk/favourable_intermediate/bone_scan_performed#pct,88.757396
 hsm_men,19,cohort/risk_group_share/higher_stage_missing#n,19

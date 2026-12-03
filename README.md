@@ -1,6 +1,6 @@
 # Code and aggregate results
 
-Bone scans before prostatectomy under a reimbursement rule that requires staging at every risk level. Version 1.0.1.
+Bone scans before prostatectomy under a reimbursement rule that requires staging at every risk level. Version 1.0.2.
 
 The repository holds analysis code and aggregate results only. It contains no patient-level rows, no patient identifiers, no dates of single men and no registry text. A median with its quartiles is given only for five or more men. The patient-level research database is restricted under institutional approval and cannot be shared.
 
